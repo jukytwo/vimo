@@ -13,15 +13,15 @@ body{-webkit-text-size-adjust:100%}
 @keyframes sk{to{background-position:-200% 0}}
 /* Vỏ ứng dụng đa thiết bị.
    Điện thoại (đến 760px): thanh thẻ cố định ở đáy + bảng "Thêm" trượt lên.
-   Máy tính bảng ngang (cảm ứng, từ 1024px): cột thẻ dọc bên trái, nội dung bên phải.
+   Máy tính bảng ngang (cảm ứng, từ 1024px): như máy tính cùng bề ngang (anh Vũ 01/12/2026).
    Máy tính: giữ nguyên bố cục dashboard. */
 :root{--app-bar:#0E1C38;--app-bar-fg:#AEB9D0;--app-bar-on:#FFE29A;--app-bar-line:rgba(226,194,117,.35);--app-scrim:rgba(8,14,30,.55)}
 .app-bar,.app-sheet{display:none}
 .vm-tabs{top:env(safe-area-inset-top,0px)}
 #vm-print,#sx-print{display:none!important}
 
-/* ---------- cảm ứng: vùng chạm lớn hơn ---------- */
-@media (pointer:coarse){
+/* ---------- cảm ứng hẹp (điện thoại, máy tính bảng dọc): vùng chạm lớn hơn; iPad xoay ngang giữ đúng bản máy tính (anh Vũ 01/12/2026) ---------- */
+@media (pointer:coarse) and (max-width:1023px),(pointer:coarse) and (max-height:600px){
   .sim-row input[type=range]{height:34px}
   .sim-row input[type=range]::-webkit-slider-thumb{width:28px;height:28px;margin-top:-11px}
   .sim-row input[type=range]::-moz-range-thumb{width:24px;height:24px}
@@ -75,18 +75,6 @@ body{-webkit-text-size-adjust:100%}
   .app-row .lbl{font-size:13.5px;font-weight:600}
   .app-close{justify-self:stretch;font:inherit;font-size:14px;font-weight:700;min-height:48px;border-radius:14px;border:1px solid var(--color-border-line);background:var(--color-panel);color:var(--color-fg);cursor:pointer}
   html.app-lock,html.app-lock body{overflow:hidden}
-}
-
-/* ---------- máy tính bảng xoay ngang (cảm ứng) ---------- */
-@media (min-width:1024px) and (hover:none) and (pointer:coarse){
-  .vm{display:grid;grid-template-columns:200px minmax(0,1fr);column-gap:22px;max-width:1360px}
-  .vm>*{grid-column:2;min-width:0}
-  .vm>.vm-hero{grid-column:1/-1}
-  .vm>.vm-tabs{grid-column:1;grid-row:2/span 40;align-self:start;position:sticky;top:calc(12px + env(safe-area-inset-top,0px));
-    flex-direction:column;overflow:visible;margin:4px 0 0;padding:8px;-webkit-mask-image:none;mask-image:none}
-  .vm>.vm-tabs .vm-tab{white-space:normal;text-align:left;padding:.75rem .85rem;font-size:14px;line-height:1.3}
-  .vm>.vm-tabs .vm-tab[aria-selected=true]::after{left:auto;right:6px;top:12px;bottom:12px;width:3px;height:auto}
-  .vm>.vm-foot{grid-column:1/-1}
 }
 
 /* ---------- điện thoại: gọn trang Tổng quan (13/10/2026) ---------- */
