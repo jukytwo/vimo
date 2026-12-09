@@ -3930,5 +3930,97 @@
  {
   "vi": "CPI tháng # #% so cùng kỳ (tháng #: #%); giá bán đầu ra PMI tăng chậm nhất từ #/#",
   "en": "CPI, month #: #% year on year (month #: #%); PMI output prices rising at the slowest pace since #/#"
+ },
+ {
+  "vi": "giao thông giảm #% so tháng # (xăng dầu), kéo CPI giảm # điểm",
+  "en": "transport down #% from month # (fuel), cutting CPI by # points"
+ },
+ {
+  "vi": "Đến cuối tháng # tăng #% so cuối #",
+  "en": "To end-month # up #% vs end-#"
+ },
+ {
+  "vi": "# tháng đạt khoảng #% kế hoạch (Bộ Tài chính)",
+  "en": "# months: about #% of plan (Ministry of Finance)"
+ },
+ {
+  "vi": "Tỷ giá trung tâm # đồng/USD (#/#)",
+  "en": "Central rate # VND/USD (#/#)"
+ },
+ {
+  "vi": "Tỷ giá trung tâm #.# đồng/USD (#/#)",
+  "en": "Central rate #,# VND/USD (#/#)"
+ },
+ {
+  "vi": "Tháng #: #%; tháng #: #%",
+  "en": "Month #: #%; month #: #%"
+ },
+ {
+  "vi": "Tháng #: #; tháng #: #",
+  "en": "Month #: #; month #: #"
+ },
+ {
+  "vi": "Tháng #: khoảng #%; tháng #: khoảng #% [TVN]",
+  "en": "Month #: about #%; month #: about #% [TVN]"
+ },
+ {
+  "vi": "Cuối tháng #: #% so cuối #",
+  "en": "End-month #: #% vs end-#"
+ },
+ {
+  "vi": "# tháng: khoảng #% kế hoạch [BTC]",
+  "en": "# months: about #% of plan [MoF]"
+ },
+ {
+  "vi": "#% (# tháng)",
+  "en": "#% (# months)"
+ },
+ {
+  "vi": "# (# tháng)",
+  "en": "# (# months)"
+ },
+ {
+  "vi": "Khoảng #% kế hoạch (# tháng)",
+  "en": "About #% of plan (# months)"
+ },
+ {
+  "vi": "Nhập siêu # (# tháng)",
+  "en": "Trade deficit # (# months)"
+ },
+ {
+  "vi": "#% (cuối tháng #)",
+  "en": "#% (end-month #)"
+ },
+ {
+  "vi": "IIP tháng # #% (tháng # #%); PMI # (tháng #: #), còn trên # nhưng hạ tốc; đơn hàng xuất khẩu mới giảm tháng thứ tư",
+  "en": "IIP in month # #% (month # #%); PMI # (month #: #), still above # but growth eased; new export orders fell for a fourth month"
+ },
+ {
+  "vi": "CPI tháng # #% so cùng kỳ (tháng #: #%), giảm #% so tháng trước vì giao thông giảm #%; giá bán đầu ra PMI tháng # tăng nhanh hơn tháng #",
+  "en": "CPI in month # #% y/y (month #: #%), down #% m/m as transport fell #%; PMI output prices in month # rose faster than in month #"
+ },
+ {
+  "vi": "Tín dụng #% từ đầu năm đến cuối tháng # và #% đến #/# (Ngân hàng Nhà nước); số so cùng kỳ mới nhất vẫn là #% ngày #/#",
+  "en": "Credit #% year to date at end-month # and #% to #/# (State Bank); the latest year-on-year figure is still #% on #/#"
+ },
+ {
+  "vi": "Tháng # xuất siêu # tỷ USD (tháng #: #); # tháng nhập siêu # tỷ USD (# tháng: #)",
+  "en": "Month # trade surplus USD #bn (month #: #); # months trade deficit USD #bn (# months: #)"
+ },
+ {
+  "vi": "FDI đăng ký #% và FDI giải ngân #% (# tháng; chênh gần # điểm)",
+  "en": "Registered FDI #% and disbursed FDI #% (# months; a gap of nearly # points)"
+ },
+ {
+  "vi": "Cục Thống kê (CPI tháng #/#)",
+  "en": "Statistics Office (CPI, month #/#)"
+ },
+ {
+  "vi": "Tín dụng so cuối #",
+  "en": "Credit vs end-#"
+ },
+ {
+  "vi": "Cuối tháng #/#",
+  "en": "End of month #/#"
  }
 ]

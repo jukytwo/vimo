@@ -13,15 +13,15 @@
   "rate_low": 5.9,
   "rate_high": 10,
   "real_low": 1.5,
-  "real_high": 5
+  "real_high": 5.6
  },
  {
   "table": "realrate",
   "side": "Người đi vay (lãi cho vay)",
   "rate_low": 8,
   "rate_high": 10.7,
-  "real_low": 3,
-  "real_high": 6
+  "real_low": 3.6,
+  "real_high": 6.3
  },
  {
   "table": "impact",

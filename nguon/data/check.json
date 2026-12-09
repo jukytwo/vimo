@@ -86,8 +86,8 @@
   "table": "matrix",
   "group": "Sản xuất",
   "pair": "IIP, GDP và PMI",
-  "verdict": "Cảnh báo",
-  "evidence": "IIP tháng 10 +15,0% (tháng 9 +14,2%); PMI 52,3 (từ 51,9); đơn hàng xuất khẩu giảm tháng thứ ba"
+  "verdict": "Ủng hộ một phần",
+  "evidence": "IIP tháng 11 +18,6% (tháng 10 +15,0%); PMI 52,1 (tháng 10: 52,3), còn trên 50 nhưng hạ tốc; đơn hàng xuất khẩu mới giảm tháng thứ tư"
  },
  {
   "table": "matrix",
@@ -157,14 +157,14 @@
   "group": "Cầu, dịch vụ và giá",
   "pair": "CPI và giá bán đầu ra PMI",
   "verdict": "Phân kỳ",
-  "evidence": "CPI tháng 9 5,08% so cùng kỳ (tháng 10: 5,09%); giá bán đầu ra PMI tăng chậm nhất từ 6/2025"
+  "evidence": "CPI tháng 11 3,14% so cùng kỳ (tháng 10: 5,09%), giảm 1,41% so tháng trước vì giao thông giảm 10,51%; giá bán đầu ra PMI tháng 11 tăng nhanh hơn tháng 10"
  },
  {
   "table": "matrix",
   "group": "Tín dụng và tiền tệ",
   "pair": "Hai nguồn số tín dụng",
   "verdict": "Cảnh báo",
-  "evidence": "Tín dụng +11,59% từ đầu năm và +16,69% so cùng kỳ (Ngân hàng Nhà nước); số tín dụng trong báo cáo Cục Thống kê công bố theo kỳ khác"
+  "evidence": "Tín dụng +14,4% từ đầu năm đến cuối tháng 11 và +13,63% đến 20/11 (Ngân hàng Nhà nước); số so cùng kỳ mới nhất vẫn là +16,69% ngày 30/9"
  },
  {
   "table": "matrix",
@@ -184,15 +184,15 @@
   "table": "matrix",
   "group": "Ngoại thương, FDI, thị trường",
   "pair": "Cán cân thương mại tháng và lũy kế",
-  "verdict": "Cảnh báo",
-  "evidence": "Tháng 10 xuất siêu 7,31 tỷ USD; 10 tháng nhập siêu 12,07 tỷ USD (9 tháng: 19,42)"
+  "verdict": "Ủng hộ một phần",
+  "evidence": "Tháng 11 xuất siêu 4,24 tỷ USD (tháng 10: 7,31); 11 tháng nhập siêu 7,81 tỷ USD (10 tháng: 12,07)"
  },
  {
   "table": "matrix",
   "group": "Ngoại thương, FDI, thị trường",
   "pair": "FDI đăng ký và FDI giải ngân",
   "verdict": "Cảnh báo",
-  "evidence": "FDI đăng ký +74,0% và FDI giải ngân +13,1% (10 tháng; chênh hơn 60 điểm)"
+  "evidence": "FDI đăng ký +72,5% và FDI giải ngân +13,6% (11 tháng; chênh gần 59 điểm)"
  },
  {
   "table": "matrix",
@@ -200,12 +200,6 @@
   "pair": "GDP và thị trường chứng khoán",
   "verdict": "Phân kỳ",
   "evidence": "GDP +9,95% và VN-Index quý III -4,91%, khối ngoại bán ròng sau nâng hạng (Thị trường đi ngược kinh tế)"
- },
- {
-  "table": "pmi_iip",
-  "month": "T5",
-  "pmi": 52.8,
-  "iip": null
  },
  {
   "table": "pmi_iip",
@@ -230,26 +224,6 @@
   "month": "T9",
   "pmi": 51.9,
   "iip": 14.2
- },
- {
-  "table": "trend",
-  "series": "cpi",
-  "order": 0,
-  "month": "T4",
-  "period": "Tháng 4/2026",
-  "value": 5.46,
-  "unit": "%",
-  "source": "Cục Thống kê (Tổng quan CPI tháng 4/2026)"
- },
- {
-  "table": "trend",
-  "series": "cpi",
-  "order": 1,
-  "month": "T5",
-  "period": "Tháng 5/2026",
-  "value": 5.6,
-  "unit": "%",
-  "source": "Cục Thống kê (CPI tháng 5/2026)"
  },
  {
   "table": "trend",
@@ -302,9 +276,25 @@
   "source": "Cục Thống kê (CPI tháng 10/2026)"
  },
  {
+  "table": "trend",
+  "series": "cpi",
+  "order": 7,
+  "month": "T11",
+  "period": "Tháng 11/2026",
+  "value": 3.14,
+  "unit": "%",
+  "source": "Cục Thống kê (CPI tháng 11/2026)"
+ },
+ {
   "table": "pmi_iip",
   "month": "T10",
   "pmi": 52.3,
   "iip": 15.0
+ },
+ {
+  "table": "pmi_iip",
+  "month": "T11",
+  "pmi": 52.1,
+  "iip": 18.6
  }
 ]

@@ -23,7 +23,7 @@
   "min": 13,
   "max": 20,
   "step": 0.5,
-  "hint": "Đến 30/9 tăng 11,59% so cuối 2025"
+  "hint": "Đến cuối tháng 11 tăng 14,4% so cuối 2025"
  },
  {
   "table": "param",
@@ -62,7 +62,7 @@
   "min": 70,
   "max": 105,
   "step": 1,
-  "hint": "9 tháng đạt 59,9% kế hoạch"
+  "hint": "11 tháng đạt khoảng 84% kế hoạch (Bộ Tài chính)"
  },
  {
   "table": "param",
@@ -75,7 +75,7 @@
   "min": 0,
   "max": 30,
   "step": 1,
-  "hint": "9 tháng tăng 12,1%"
+  "hint": "11 tháng tăng 13,6%"
  },
  {
   "table": "param",
@@ -114,7 +114,7 @@
   "min": -1,
   "max": 6,
   "step": 0.25,
-  "hint": "Tỷ giá trung tâm +2,01%"
+  "hint": "Tỷ giá trung tâm 25.700 đồng/USD (04/12)"
  },
  {
   "table": "param",
@@ -127,7 +127,7 @@
   "min": 65,
   "max": 135,
   "step": 1,
-  "hint": "Ngày 02/10: 102,25 USD"
+  "hint": "Ngày 03/12: 92,94 USD"
  },
  {
   "table": "param",
