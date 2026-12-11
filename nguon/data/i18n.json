@@ -96,8 +96,8 @@
   "en": "# · Early warning lights"
  },
  {
-  "vi": "# · Đến tay người dân",
-  "en": "# · Reaching households"
+  "vi": "# · Thu nhập hộ gia đình",
+  "en": "# · Household income"
  },
  {
   "vi": "# điểm",
@@ -220,8 +220,8 @@
   "en": "; real income is the number to watch next"
  },
  {
-  "vi": ", nhưng thu nhập, lương và việc làm tăng chậm hơn nhiều: phần chênh dựa vào vay nợ và giá tài sản.",
-  "en": ", but income, wages and jobs are growing much more slowly: the gap relies on borrowing and asset prices."
+  "vi": ", thu nhập, lương và việc làm tăng chậm hơn; phần chênh có thể đến từ tín dụng tiêu dùng, tiền tiết kiệm và giá tài sản.",
+  "en": ", while income, wages and jobs are growing more slowly; the gap may come from consumer credit, savings and asset prices."
  },
  {
   "vi": ", nên phải nhường quyền tự quyết lãi suất.",
@@ -988,12 +988,12 @@
   "en": "Full-year GDP #"
  },
  {
-  "vi": "GDP cả năm đạt khoảng #%, thấp hơn mục tiêu #% khoảng # điểm. Quý IV cần #% mới đạt mục tiêu; giả định hiện tại cho #%.",
-  "en": "Full-year GDP about #%, below the #% target by about # points. Q4 needs #% to hit the target; the current assumption gives #%."
+  "vi": "Với giả định đang chọn, GDP cả năm khoảng #% (kế hoạch #%). Mốc kế hoạch quý IV là #%; giả định đang chọn cho #%.",
+  "en": "Under the chosen assumptions, full-year GDP is about #% (plan #%). The Q4 plan mark is #%; your assumptions give #%."
  },
  {
-  "vi": "GDP cả năm đạt khoảng #%, vượt mục tiêu #% khoảng # điểm. Quý IV cần #% mới đạt mục tiêu; giả định hiện tại cho #%.",
-  "en": "Full-year GDP about #%, above the #% target by about # points. Q4 needs #% to hit the target; the current assumption gives #%."
+  "vi": "Với giả định đang chọn, GDP cả năm khoảng #% (kế hoạch #%). Mốc kế hoạch quý IV là #%; giả định đang chọn cho #%.",
+  "en": "Under the chosen assumptions, full-year GDP is about #% (plan #%). The Q4 plan mark is #%; your assumptions give #%."
  },
  {
   "vi": "GDP danh nghĩa",
@@ -1260,8 +1260,8 @@
   "en": "Low-income households spend more on food, housing and utilities, so they face higher inflation."
  },
  {
-  "vi": "I cần (điểm)",
-  "en": "Required I (pts)"
+  "vi": "I tương ứng (điểm)",
+  "en": "Matching I (pts)"
  },
  {
   "vi": "I tương ứng",
@@ -1400,7 +1400,7 @@
   "en": "About #% of plan"
  },
  {
-  "vi": "Khoảng hở",
+  "vi": "Khoảng cách",
   "en": "Gap"
  },
  {
@@ -1868,8 +1868,8 @@
   "en": "Part of GDP is goods produced but not yet sold"
  },
  {
-  "vi": "Một trang A4 dạng ảnh: kết quả, việc phải làm, kết luận, giả định đã đổi",
-  "en": "One A4 page as an image: results, tasks, conclusions, changed assumptions"
+  "vi": "Một trang A4 dạng ảnh: kết quả, giả định tương ứng, kết luận, giả định đã đổi",
+  "en": "One A4 page as an image: results, matching assumptions, conclusions, changed assumptions"
  },
  {
   "vi": "Một trang A4: bốn con số, đèn cảnh báo và tám nhận định, để in hoặc gửi Zalo",
@@ -2176,8 +2176,8 @@
   "en": "Scenario PDF"
  },
  {
-  "vi": "PDF nhiều trang: bốn kết quả, chỉ tiêu vừa kéo và việc phải làm, kết luận vĩ mô, giả định, GDP và CPI được tạo từ đâu, đặt mục tiêu",
-  "en": "Multi-page PDF: the four results, the target you dragged and what must be done, macro conclusions, assumptions, where GDP and CPI come from, target setting"
+  "vi": "PDF nhiều trang: bốn kết quả, chỉ tiêu vừa kéo và giả định tương ứng, kết luận vĩ mô, giả định, GDP và CPI được tạo từ đâu, đặt mục tiêu",
+  "en": "Multi-page PDF: the four results, the target you dragged and the matching assumptions, macro conclusions, assumptions, where GDP and CPI come from, target setting"
  },
  {
   "vi": "PMI (đường)",
@@ -2320,12 +2320,12 @@
   "en": "Q4"
  },
  {
-  "vi": "Quý IV cần bao nhiêu bánh, và cả năm sẽ ra sao",
-  "en": "How big a slice Q4 needs, and how the full year turns out"
+  "vi": "Quý IV và cả năm theo công thức GDP",
+  "en": "Q4 and the full year by the GDP formula"
  },
  {
-  "vi": "Quý IV cần gì",
-  "en": "What Q4 needs"
+  "vi": "Động lực quý IV",
+  "en": "Q4 drivers"
  },
  {
   "vi": "Quý IV/#",
@@ -2668,8 +2668,8 @@
   "en": "Consumption grew almost as fast as"
  },
  {
-  "vi": "Tiêu dùng tăng gần bằng GDP, nhưng thu nhập, lương và việc làm tăng chậm hơn nhiều: phần chênh dựa vào vay nợ và giá tài sản.",
-  "en": "Consumption grew almost as fast as GDP, but income, wages and employment grew much more slowly: the gap is funded by borrowing and asset prices."
+  "vi": "Tiêu dùng tăng gần bằng GDP, thu nhập, lương và việc làm tăng chậm hơn; phần chênh có thể đến từ tín dụng tiêu dùng, tiền tiết kiệm và giá tài sản.",
+  "en": "Consumption grew almost as fast as GDP, while income, wages and employment grew more slowly; the gap may come from consumer credit, savings and asset prices."
  },
  {
   "vi": "Tiêu thụ và tồn kho chế biến",
@@ -2740,8 +2740,8 @@
   "en": "Fiscal to I"
  },
  {
-  "vi": "Tìm mức I cần để quý IV đạt #%",
-  "en": "Find the I needed for Q4 to reach #%"
+  "vi": "Tính I tương ứng quý IV #%",
+  "en": "Compute the I consistent with #% in Q4"
  },
  {
   "vi": "Tích cực",
@@ -2884,8 +2884,8 @@
   "en": "Rises to #%"
  },
  {
-  "vi": "Tăng nhanh hơn thu nhập thực khoảng gấp đôi; phần chênh dựa vào vay nợ và giá tài sản",
-  "en": "Growing about twice as fast as real income; the gap relies on borrowing and asset prices"
+  "vi": "Tăng nhanh hơn thu nhập thực khoảng gấp đôi; phần chênh có thể đến từ tín dụng tiêu dùng, tiền tiết kiệm và giá tài sản",
+  "en": "Growing about twice as fast as real income; the gap may come from consumer credit, savings and asset prices"
  },
  {
   "vi": "Tăng quý gần nhất (%)",
@@ -2928,8 +2928,8 @@
   "en": "Growth confirmed"
  },
  {
-  "vi": "Tăng trưởng được số liệu khác xác nhận; thu nhập thực là số cần theo dõi tiếp. Đi qua từng thẻ theo đúng công thức GDP = C + G + I + NX để thấy tiền đi đâu, ai được hưởng và quý IV cần gì.",
-  "en": "Growth is confirmed by other data; real income is the number to watch next. Go through each card following the formula GDP = C + G + I + NX to see where the money goes, who benefits and what Q4 needs."
+  "vi": "Tăng trưởng được số liệu khác xác nhận; thu nhập thực là số cần theo dõi tiếp. Đi qua từng thẻ theo đúng công thức GDP = C + G + I + NX để thấy tiền đi đâu, thu nhập chảy về nhóm nào và quý IV dựa vào động lực nào.",
+  "en": "Growth is confirmed by other data; real income is the number to watch next. Go through each card following the formula GDP = C + G + I + NX to see where the money goes, which groups income flows to and which drivers Q4 relies on."
  },
  {
   "vi": "Tạo mã chia sẻ",
@@ -2988,8 +2988,8 @@
   "en": "From GDP to GNI: the pie produced and who owns it"
  },
  {
-  "vi": "Từ GDP đến túi tiền (% tăng so cùng kỳ)",
-  "en": "From GDP to the wallet (% change year on year)"
+  "vi": "Từ GDP đến thu nhập hộ gia đình (% tăng so cùng kỳ)",
+  "en": "From GDP to household income (% change year on year)"
  },
  {
   "vi": "Từ công thức GDP đến định hướng ngành",
@@ -3896,8 +3896,8 @@
   "en": "faster than estimated nominal GDP of about 14–15%"
  },
  {
-  "vi": "Tăng nhanh hơn nhiều so với thu nhập thực của người lao động; phần chênh dựa vào vay nợ, giá tài sản và kiều hối",
-  "en": "Growing much faster than workers' real income; the gap leans on borrowing, asset prices and remittances"
+  "vi": "Tăng nhanh hơn nhiều so với thu nhập thực của người lao động; phần chênh có thể đến từ tín dụng tiêu dùng, tiền tiết kiệm, giá tài sản và kiều hối",
+  "en": "Growing much faster than workers' real income; the gap may come from consumer credit, savings, asset prices and remittances"
  },
  {
   "vi": "Chênh lệch thống kê",

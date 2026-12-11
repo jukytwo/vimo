@@ -228,8 +228,8 @@
   "table": "brief",
   "id": "l1",
   "kind": "line",
-  "text": "Tăng trưởng có thật nhưng dồn vào đầu tư và vốn vay: quý III đầu tư (I) góp 7,06 điểm, tín dụng tăng 16,69%, nhanh hơn GDP danh nghĩa ước khoảng 14–15%.",
-  "text_en": "Growth is real but leans on investment and borrowing: in Q3 investment (I) added 7.06 points and credit grew 16.69%, faster than estimated nominal GDP of about 14–15%."
+  "text": "Tăng trưởng dồn vào đầu tư và vốn vay: quý III đầu tư (I) góp 7,06 điểm, tín dụng tăng 16,69%, nhanh hơn GDP danh nghĩa ước khoảng 14–15%.",
+  "text_en": "Growth leans on investment and borrowing: in Q3 investment (I) added 7.06 points and credit grew 16.69%, faster than estimated nominal GDP of about 14–15%."
  },
  {
   "table": "brief",
@@ -263,8 +263,8 @@
   "table": "brief",
   "id": "k1",
   "kind": "kl",
-  "text": "Kịch bản cơ sở của TVN cho GDP 2026 là khoảng 9,6%, mức cao nhất nhiều năm. Tăng trưởng là thật nhưng hẹp: dồn vào đầu tư, công nghiệp và vốn vay, còn thu nhập của người lao động đi sau.",
-  "text_en": "TVN's base case for 2026 GDP is about 9.6%, the highest in many years. Growth is real but narrow: it leans on investment, industry and borrowing, while workers' incomes lag."
+  "text": "Kịch bản cơ sở của TVN cho GDP 2026 là khoảng 9,6%, mức cao nhất nhiều năm. Tăng trưởng tập trung vào đầu tư, công nghiệp và vốn vay, còn thu nhập của người lao động đi sau.",
+  "text_en": "TVN's base case for 2026 GDP is about 9.6%, the highest in many years. Growth is concentrated in investment, industry and borrowing, while workers' incomes lag."
  },
  {
   "table": "ratio",
@@ -310,7 +310,7 @@
   "table": "alert",
   "id": "gap",
   "order": 3,
-  "label": "Khoảng hở năng suất và thu nhập thực",
+  "label": "Khoảng cách năng suất và thu nhập thực",
   "warn": 2,
   "bad": 4,
   "unit": "điểm",
@@ -1293,10 +1293,10 @@
   "table": "route",
   "id": "r3",
   "order": 3,
-  "q": "Người dân có được hưởng?",
-  "a": "Khoảng hở giữa GDP và thu nhập thực cho câu trả lời.",
+  "q": "Thu nhập hộ gia đình tăng thế nào?",
+  "a": "Khoảng cách giữa GDP và thu nhập thực cho câu trả lời.",
   "page": "p4",
-  "q_en": "Do households benefit?",
+  "q_en": "How are household incomes doing?",
   "a_en": "The gap between GDP and real income answers it."
  },
  {
@@ -2120,8 +2120,8 @@
   "table": "concl",
   "id": "kl_p1",
   "page": "p1",
-  "text": "Kịch bản cơ sở của TVN cho GDP 2026 là khoảng 9,6%, mức cao nhất nhiều năm. Cả hai phương pháp cùng xác nhận tăng trưởng quý III là thật, nhưng hẹp: dồn vào đầu tư, công nghiệp và vốn vay, còn thu nhập thực mỗi lao động chỉ tăng 4,87%.",
-  "text_en": "TVN's base case for 2026 GDP is about 9.6%, the highest in many years. Both methods confirm Q3 growth is real but narrow: it leans on investment, industry and borrowing, while real earnings per worker rose only 4.87%."
+  "text": "Kịch bản cơ sở của TVN cho GDP 2026 là khoảng 9,6%, mức cao nhất nhiều năm. Cả hai phương pháp cùng xác nhận tăng trưởng quý III; động lực tập trung vào đầu tư, công nghiệp và vốn vay, còn thu nhập thực mỗi lao động chỉ tăng 4,87%.",
+  "text_en": "TVN's base case for 2026 GDP is about 9.6%, the highest in many years. Both methods confirm Q3 growth; the drivers are concentrated in investment, industry and borrowing, while real earnings per worker rose only 4.87%."
  },
  {
   "table": "concl",
