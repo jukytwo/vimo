@@ -1273,11 +1273,11 @@
   "table": "route",
   "id": "r1",
   "order": 1,
-  "q": "Kinh tế tăng nhanh thật không?",
-  "a": "Có, nhưng tăng nhờ đâu mới quan trọng: xem bốn cấu phần C, G, I, NX.",
+  "q": "Kinh tế tăng nhanh đến đâu?",
+  "a": "Tăng nhờ đâu mới quan trọng: xem bốn cấu phần C, G, I, NX.",
   "page": "p2",
-  "q_en": "Is the growth real?",
-  "a_en": "Yes; what matters is where it comes from: see the four components C, G, I, NX."
+  "q_en": "How fast is the economy growing?",
+  "a_en": "What matters is where growth comes from: see the four components C, G, I, NX."
  },
  {
   "table": "route",

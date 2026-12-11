@@ -654,7 +654,7 @@
   "ok": -0.25,
   "hard": -0.5,
   "label": "Hạ lãi suất cho vay",
-  "ref": "Lạm phát sát mục tiêu nên dư địa hạ lãi suất hẹp; giảm quá 0,5 điểm dễ gây áp lực tỷ giá"
+  "ref": "Lạm phát đang sát mục tiêu; trong mô hình, giảm quá 0,5 điểm làm tăng áp lực lên tỷ giá"
  },
  {
   "table": "feas",

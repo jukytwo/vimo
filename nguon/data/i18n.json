@@ -588,8 +588,8 @@
   "en": "Policy (policy rate)"
  },
  {
-  "vi": "Chính sách trông như nới lỏng, nhưng người gửi và người vay đang sống trong môi trường tiền đắt. Dư địa hạ lãi suất gần như không còn.",
-  "en": "Policy looks accommodative, but savers and borrowers are living with expensive money. There is almost no room left to cut rates."
+  "vi": "Chính sách trông như nới lỏng, nhưng lãi suất thực của người gửi và người vay đều dương, tức tiền vẫn đắt so với lạm phát.",
+  "en": "Policy looks accommodative, but real rates for both savers and borrowers are positive, so money is still expensive relative to inflation."
  },
  {
   "vi": "Chưa có kịch bản nào được lưu.",
@@ -1980,7 +1980,7 @@
   "en": "Language"
  },
  {
-  "vi": "Người dân",
+  "vi": "Hộ gia đình",
   "en": "Households"
  },
  {
