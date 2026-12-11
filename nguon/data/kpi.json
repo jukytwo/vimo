@@ -86,14 +86,14 @@
  {
   "table": "headline",
   "id": "i_need_q4",
-  "label": "I quý IV phải tăng để đạt 12,5%",
+  "label": "I quý IV tương ứng mốc 12,5%",
   "value": 31.5,
   "unit": "%",
-  "note": "quý III chỉ +21,39%; xác suất 15–20%",
+  "note": "quý III: +21,39%",
   "tone": "bad",
-  "period": "Quý IV/2026 (cần đạt)",
+  "period": "Quý IV/2026 (mốc kế hoạch)",
   "upd": "2026-10-07",
-  "period_en": "Q4/2026 (required)"
+  "period_en": "Q4/2026 (plan mark)"
  },
  {
   "table": "credit_q3",

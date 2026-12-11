@@ -176,12 +176,12 @@
   "en": "% of plan"
  },
  {
-  "vi": "(I) phải tăng khoảng #%, cao hơn quý III # điểm. Kịch bản có xác suất cao nhất là cơ sở (#%): GDP quý IV #–#%, cả năm #–#%.",
-  "en": "(I) needs to grow about #%, # points above Q3. The most likely scenario is Base (#%): Q4 GDP #–#%, full year #–#%."
+  "vi": "(I) tăng khoảng #%, cao hơn quý III # điểm. Kịch bản có xác suất cao nhất là cơ sở (#%): GDP quý IV #–#%, cả năm #–#%.",
+  "en": "(I) growth at about #%, # points above Q3. The most likely scenario is Base (#%): Q4 GDP #–#%, full year #–#%."
  },
  {
-  "vi": "(I) phải tăng khoảng #%; hiện đang là #%.",
-  "en": "(I) needs to grow about #%; currently #%."
+  "vi": "(I) tương ứng khoảng #%; hiện đang là #%.",
+  "en": "(I) growth at about #%; it is currently #%."
  },
  {
   "vi": "(tháng trước",
@@ -212,12 +212,12 @@
   "en": ", faster than the previous month"
  },
  {
-  "vi": ", nhưng chưa đến tay người dân",
-  "en": ", but not yet reaching households"
+  "vi": "; thu nhập thực là số cần theo dõi tiếp",
+  "en": "; real income is the number to watch next"
  },
  {
-  "vi": ", nhưng mới đến tay người dân một phần",
-  "en": ", but only partly reaching households"
+  "vi": "; thu nhập thực là số cần theo dõi tiếp",
+  "en": "; real income is the number to watch next"
  },
  {
   "vi": ", nhưng thu nhập, lương và việc làm tăng chậm hơn nhiều: phần chênh dựa vào vay nợ và giá tài sản.",
@@ -548,8 +548,8 @@
   "en": "The C+G+I+NX pie"
  },
  {
-  "vi": "Chiếc bánh to hơn, nhưng phần bánh trên bàn ăn của nhiều gia đình lại nhỏ đi. Khoảng hở giữa các thanh dưới đây là phần tăng trưởng chưa thành thu nhập.",
-  "en": "The pie is bigger, but the slice on many families' tables has shrunk. The gaps between the bars below are growth that has not yet turned into income."
+  "vi": "Chiếc bánh to hơn; các thanh dưới đây đi từ GDP tới thu nhập thực, lương và việc làm. Khoảng cách giữa các thanh là chỉ số TVN theo dõi mỗi quý.",
+  "en": "The pie is bigger; the bars below run from GDP to real income, wages and jobs. The gaps between them are a gauge TVN tracks every quarter."
  },
  {
   "vi": "Chiều",
@@ -792,8 +792,8 @@
   "en": "Component"
  },
  {
-  "vi": "Cần đạt #%",
-  "en": "Required #%"
+  "vi": "Mốc kế hoạch #%",
+  "en": "Plan mark #%"
  },
  {
   "vi": "Cầu trong nước",
@@ -1028,8 +1028,8 @@
   "en": "Q4 GDP (% year on year)"
  },
  {
-  "vi": "GDP quý IV cần đạt (%)",
-  "en": "Required Q4 GDP (%)"
+  "vi": "Mốc GDP quý IV (%)",
+  "en": "Q4 GDP plan mark (%)"
  },
  {
   "vi": "GDP quý IV là tổng đóng góp; GDP cả năm và CPI cả năm ghép số đã công bố với quý IV theo công thức trong ô. Mô hình đơn giản của TVN, không thay cho dự báo chính thức.",
@@ -1052,12 +1052,12 @@
   "en": "Quarterly GDP"
  },
  {
-  "vi": "GDP tăng #% nhưng thu nhập thực chỉ #%, lương thực tế người làm công #% và việc làm #%. Khoảng hở # điểm cho thấy tăng trưởng chưa đến tay số đông.",
-  "en": "GDP grew #% but real income only #%, real wages #% and employment #%. The # point gap shows growth has not yet reached most people."
+  "vi": "GDP tăng #% nhưng thu nhập thực chỉ #%, lương thực tế người làm công #% và việc làm #%. Khoảng cách # điểm giữa năng suất và thu nhập thực là chỉ số TVN theo dõi mỗi quý.",
+  "en": "GDP grew #% but real income only #%, real wages #% and employment #%. The #-point gap between productivity and real earnings is a gauge TVN tracks every quarter."
  },
  {
-  "vi": "GDP tăng, vì sao nhiều người thấy khó khăn hơn?",
-  "en": "GDP is growing, so why do many people feel worse off?"
+  "vi": "GDP tăng nhanh, thu nhập hộ gia đình tăng thế nào?",
+  "en": "GDP is growing fast; how are household incomes doing?"
  },
  {
   "vi": "GDP và GNI",
@@ -1264,20 +1264,20 @@
   "en": "Required I (pts)"
  },
  {
-  "vi": "I cần lấp",
-  "en": "I gap to fill"
+  "vi": "I tương ứng",
+  "en": "Implied I"
  },
  {
-  "vi": "I cần tăng #% để đạt #%, quý III mới #%.",
-  "en": "I must grow #% to reach #%; Q3 was only #%."
+  "vi": "I tương ứng #% với mốc #%, quý III mới #%.",
+  "en": "I growth implied: #% at the plan level of #%; Q3 was #%."
  },
  {
   "vi": "I phần nền",
   "en": "I baseline"
  },
  {
-  "vi": "I quý IV phải tăng để đạt #%",
-  "en": "Q4 I growth required to reach #%"
+  "vi": "I quý IV tương ứng mốc #%",
+  "en": "Q4 I growth at the #% plan mark"
  },
  {
   "vi": "I thay đổi khi lãi suất cho vay tăng # điểm (điểm %)",
@@ -1784,16 +1784,16 @@
   "en": "Buying newly built homes"
  },
  {
-  "vi": "Muốn quý IV tăng #%, I phải lấp bao nhiêu (điểm %)",
-  "en": "For Q4 growth of #%, how much must I fill (percentage points)"
+  "vi": "Mốc quý IV #%: phần I tương ứng góp bao nhiêu (điểm %)",
+  "en": "For #% in Q4: how much I would contribute (percentage points)"
  },
  {
-  "vi": "Muốn quý IV đạt #%,",
-  "en": "For Q4 to reach #%,"
+  "vi": "Theo công thức chi tiêu, mốc #% của quý IV tương ứng",
+  "en": "To reach #% in Q4, the spending formula puts"
  },
  {
-  "vi": "Muốn quý IV đạt #%, tích lũy tài sản (I) phải tăng khoảng #%, cao hơn quý III # điểm. Kịch bản có xác suất cao nhất là cơ sở (#%): GDP quý IV #–#%, cả năm #–#%.",
-  "en": "For Q4 to reach #%, capital formation (I) must grow about #%, # pts above Q3. The most likely scenario is the base case (#%): Q4 GDP #–#%, full year #–#%."
+  "vi": "Theo công thức chi tiêu, mốc #% của quý IV tương ứng tích lũy tài sản (I) tăng khoảng #%, cao hơn quý III # điểm. Kịch bản có xác suất cao nhất là cơ sở (#%): GDP quý IV #–#%, cả năm #–#%.",
+  "en": "To reach #% in Q4, the spending formula puts capital formation (I) growth at about #%, # pts above Q3. The most likely scenario is the base case (#%): Q4 GDP #–#%, full year #–#%."
  },
  {
   "vi": "Mã",
@@ -2256,8 +2256,8 @@
   "en": "State-administered prices"
  },
  {
-  "vi": "Phần lớn lao động nằm ngoài khu vực được hưởng",
-  "en": "Most workers are outside the benefiting sectors"
+  "vi": "Phần lớn lao động làm việc phi chính thức, ngoài các khu vực tăng nhanh",
+  "en": "Most workers are informal, outside the fast-growing sectors"
  },
  {
   "vi": "Quyền số nhập khẩu (M)",
@@ -2928,8 +2928,8 @@
   "en": "Growth confirmed"
  },
  {
-  "vi": "Tăng trưởng được xác nhận, nhưng chưa đến tay người dân. Đi qua từng thẻ theo đúng công thức GDP = C + G + I + NX để thấy tiền đi đâu, ai được hưởng và quý IV cần gì.",
-  "en": "Growth confirmed, but not yet reaching households. Go through each card following the formula GDP = C + G + I + NX to see where the money goes, who benefits and what Q4 needs."
+  "vi": "Tăng trưởng được số liệu khác xác nhận; thu nhập thực là số cần theo dõi tiếp. Đi qua từng thẻ theo đúng công thức GDP = C + G + I + NX để thấy tiền đi đâu, ai được hưởng và quý IV cần gì.",
+  "en": "Growth is confirmed by other data; real income is the number to watch next. Go through each card following the formula GDP = C + G + I + NX to see where the money goes, who benefits and what Q4 needs."
  },
  {
   "vi": "Tạo mã chia sẻ",
@@ -3280,8 +3280,8 @@
   "en": "higher."
  },
  {
-  "vi": "cho quý tới; vạch là mức cần đạt.",
-  "en": "for the next quarter; the marker is the required level."
+  "vi": "cho quý tới; vạch là mốc kế hoạch.",
+  "en": "for the next quarter; the marker is the plan mark."
  },
  {
   "vi": "chuyển ra nước ngoài khoảng #–# tỷ USD mỗi năm.",
@@ -3364,8 +3364,8 @@
   "en": "about #%."
  },
  {
-  "vi": "khám sức khỏe chiếc bánh GDP",
-  "en": "a health check of the GDP pie"
+  "vi": "đọc cấu trúc chiếc bánh GDP",
+  "en": "reading the structure of the GDP pie"
  },
  {
   "vi": "khối ngoại vẫn bán ròng",
@@ -3456,8 +3456,8 @@
   "en": "the rest mainly personal loans"
  },
  {
-  "vi": "quý III chỉ #%; xác suất #–#%",
-  "en": "Q3 only #%; probability #–#%"
+  "vi": "quý III: #%",
+  "en": "Q3: #%"
  },
  {
   "vi": "quý III.",
@@ -3652,8 +3652,8 @@
   "en": "Electronics #%, food #% (# months); MSG #%, NPK #%, leather footwear #%"
  },
  {
-  "vi": "Điện và thu thuế xác nhận sản lượng. Nhưng cùng một nền kinh tế, các nhịp tăng rất khác nhau: sản xuất chạy nhanh, phần đến tay người dân chạy chậm.",
-  "en": "Electricity and tax receipts confirm output. But within the same economy, growth rates differ widely: production is running fast, while what reaches households is moving slowly."
+  "vi": "Điện và thu thuế xác nhận sản lượng. Nhưng cùng một nền kinh tế, các nhịp tăng rất khác nhau: sản xuất chạy nhanh, thu nhập hộ gia đình tăng chậm hơn.",
+  "en": "Electricity and tax receipts confirm output. But within the same economy, growth rates differ widely: production is running fast, while household incomes are growing more slowly."
  },
  {
   "vi": "ĐÈN CẢNH BÁO SỚM",
@@ -3664,8 +3664,8 @@
   "en": "Exported:"
  },
  {
-  "vi": "Đã đặt I ở mức cần thiết: tích lũy tài sản phải tăng khoảng #% trong quý IV, so với #% của quý III.",
-  "en": "I has been set at the required level: capital formation must grow about #% in Q4, versus #% in Q3."
+  "vi": "Mô hình tính tích lũy tài sản tương ứng khoảng #% trong quý IV, so với #% của quý III.",
+  "en": "The model puts the matching capital formation growth at about #% in Q4, versus #% in Q3."
  },
  {
   "vi": "Đèn cảnh báo đổi màu:",
@@ -3756,12 +3756,12 @@
   "en": "Land clearance compensation, land use fees"
  },
  {
-  "vi": "Để quý IV đạt #% với các giả định còn lại giữ nguyên,",
-  "en": "For Q4 to reach #% with other assumptions unchanged,"
+  "vi": "Để quý IV đạt #% với các giả định còn lại giữ nguyên, mô hình tính",
+  "en": "For #% in Q4 with other assumptions unchanged, the model puts"
  },
  {
-  "vi": "Để quý IV đạt #% với các giả định còn lại giữ nguyên, tích lũy tài sản (I) phải tăng khoảng #%; hiện đang là #%.",
-  "en": "For Q4 to reach #% with other assumptions unchanged, capital formation (I) must grow about #%; it is currently #%."
+  "vi": "Để quý IV đạt #% với các giả định còn lại giữ nguyên, mô hình tính tích lũy tài sản (I) tương ứng khoảng #%; hiện đang là #%.",
+  "en": "For #% in Q4 with other assumptions unchanged, the model puts capital formation (I) growth at about #%; it is currently #%."
  },
  {
   "vi": "Địa chỉ",
@@ -4022,5 +4022,29 @@
  {
   "vi": "Cuối tháng #/#",
   "en": "End of month #/#"
+ },
+ {
+  "vi": "Mốc kế hoạch quý IV: phần I tương ứng góp bao nhiêu (điểm %)",
+  "en": "Q4 plan mark: how much I would contribute (percentage points)"
+ },
+ {
+  "vi": "Mô hình tính",
+  "en": "The model puts"
+ },
+ {
+  "vi": "tương ứng khoảng #% trong quý IV, so với #% của quý III.",
+  "en": "growth at about #% in Q4, versus #% in Q3."
+ },
+ {
+  "vi": "Mô hình tính mức tăng tương ứng của từng khu vực ở bảng dưới.",
+  "en": "The model's matching growth for each sector is in the table below."
+ },
+ {
+  "vi": "Mốc GDP quý IV 12,5%",
+  "en": "Q4 GDP plan mark 12.5%"
+ },
+ {
+  "vi": "Quý IV/2026 (mốc kế hoạch)",
+  "en": "Q4/2026 (plan mark)"
  }
 ]

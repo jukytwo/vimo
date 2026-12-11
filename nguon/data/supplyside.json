@@ -370,8 +370,8 @@
    "The answer to the opening puzzle: productivity rose about 8.5% but real earnings only about 4.9%, because most new value added sits in FDI factories and capital-heavy projects, where depreciation and owners' profit take a large share and wages a small one.",
    "Part of productivity is structural change: a worker moving from farming to services raises monthly income from 5.4 to 10.9 million dong, i.e. doubles it."
   ],
-  "kl": "Năng suất tăng nhanh gấp khoảng 1,7 lần thu nhập thực: người lao động chưa được chia tương xứng phần tăng trưởng.",
-  "kl_en": "Productivity is rising about 1.7 times as fast as real earnings: workers are not getting a matching share of growth."
+  "kl": "Năng suất tăng nhanh gấp khoảng 1,7 lần thu nhập thực; thu hẹp khoảng cách này là điểm cần theo dõi ở các quý tới.",
+  "kl_en": "Productivity is rising about 1.7 times as fast as real earnings; narrowing that gap is the point to watch in coming quarters."
  },
  {
   "table": "verify",
@@ -545,8 +545,8 @@
   "en": "Hai Phong",
   "m9": 12.08,
   "q3": null,
-  "note": "Cần khoảng 15,39% quý IV để đạt mục tiêu năm",
-  "note_en": "Needs about 15.39% in Q4 for its annual target",
+  "note": "",
+  "note_en": "",
   "tone": ""
  },
  {
@@ -635,8 +635,8 @@
   "en": "Ho Chi Minh City",
   "m9": 9.06,
   "q3": 9.86,
-  "note": "Cần khoảng 13,23% quý IV",
-  "note_en": "Needs about 13.23% in Q4",
+  "note": "",
+  "note_en": "",
   "tone": "n"
  },
  {
@@ -645,8 +645,8 @@
   "en": "Hanoi",
   "m9": 8.85,
   "q3": 10.02,
-  "note": "Cần khoảng 16,55% quý IV để đạt 11%",
-  "note_en": "Needs about 16.55% in Q4 to reach 11%",
+  "note": "",
+  "note_en": "",
   "tone": "r"
  },
  {
@@ -694,16 +694,14 @@
   "id": "region",
   "vi": [
    "Số địa phương tăng từ 10% trở lên lên 12 trong 9 tháng và 17 riêng quý III, từ 7 trong nửa đầu năm: tăng tốc đã lan rộng hơn theo địa lý.",
-   "Hai đầu tàu đều dưới 10% trong 9 tháng (TP Hồ Chí Minh 9,06%, Hà Nội 8,85%), dù quý III đã tăng tốc; vì quy mô lớn, mức đóng góp của hai thành phố vẫn lớn hơn mọi tỉnh tăng hai con số.",
-   "24 trên 34 địa phương còn thấp hơn mục tiêu năm; 9 địa phương, trong đó có Hà Nội và Hải Phòng, phải tăng trên 15% trong quý IV: khi mục tiêu chia nhỏ theo tỉnh, khoảng cách với thực tế còn rộng hơn bức tranh cả nước."
+   "Hai đầu tàu đều dưới 10% trong 9 tháng (TP Hồ Chí Minh 9,06%, Hà Nội 8,85%), dù quý III đã tăng tốc; vì quy mô lớn, mức đóng góp của hai thành phố vẫn lớn hơn mọi tỉnh tăng hai con số."
   ],
   "en": [
    "Provinces growing 10% or more rose to 12 over nine months and 17 in Q3 alone, from 7 in the first half: the acceleration has spread geographically.",
-   "Both hubs are below 10% for nine months (Ho Chi Minh City 9.06%, Hanoi 8.85%) despite a faster Q3; given their size, each still contributes more than any double-digit province.",
-   "24 of 34 provinces are below their annual targets; 9, including Hanoi and Hai Phong, need more than 15% in Q4: split by province, the gap to reality is wider than the national picture."
+   "Both hubs are below 10% for nine months (Ho Chi Minh City 9.06%, Hanoi 8.85%) despite a faster Q3; given their size, each still contributes more than any double-digit province."
   ],
-  "kl": "Tăng tốc đã lan ra nhiều tỉnh, nhưng hai thành phố lớn vẫn dưới 10% nên mục tiêu cả nước khó đạt.",
-  "kl_en": "Acceleration has spread to many provinces, but the two big cities are still below 10%, which keeps the national target out of reach."
+  "kl": "Tăng tốc đã lan ra nhiều tỉnh; TP Hồ Chí Minh và Hà Nội, hai đầu tàu còn dưới 10% sau 9 tháng, là hai địa phương cần theo dõi trong quý IV.",
+  "kl_en": "Acceleration has spread to many provinces; Ho Chi Minh City and Hanoi, the two hubs still below 10% after nine months, are the places to watch in Q4."
  },
  {
   "table": "bridge",
@@ -901,15 +899,15 @@
  },
  {
   "table": "q4s",
-  "vi": "Mục tiêu 12,5%",
-  "en": "12.5% target",
+  "vi": "Mốc kế hoạch 12,5%",
+  "en": "12.5% plan mark",
   "v": [
    4.5,
    15.3,
    12.2,
    12.0
   ],
-  "prob": "15–20%",
+  "prob": "–",
   "q4": 12.53,
   "year": 9.99
  },
@@ -1020,23 +1018,23 @@
   "table": "nd",
   "id": "ceil",
   "vi": [
-   "Trần tăng trưởng theo phía sản xuất: GDP quý IV tối đa khoảng 12,3%, cả năm khoảng 9,9%, thấp hơn mức cần cho mục tiêu 12,5% và 10%.",
-   "Chỗ kịch kim là dịch vụ cho người dân: thu nhập thực chỉ tăng khoảng 4,9%, nên dịch vụ tối đa khoảng 11,6% trong khi mục tiêu cần 12,2%; đây là bản sao phía sản xuất của chuyện tiêu dùng kịch trần ở phía chi tiêu.",
+   "Trần tăng trưởng theo phía sản xuất: GDP quý IV tối đa khoảng 12,3%, cả năm khoảng 9,9%.",
+   "Chỗ kịch kim là dịch vụ cho người dân: thu nhập thực chỉ tăng khoảng 4,9%, nên dịch vụ tối đa khoảng 11,6% (mốc 12,5% tương ứng 12,2%); đây là bản sao phía sản xuất của chuyện tiêu dùng kịch trần ở phía chi tiêu.",
    "Công nghiệp và xây dựng chỉ chạm mức cần 15,3% khi cả chế biến, xây dựng, khai khoáng và điện cùng chạy tối đa: chế biến bị chặn bởi đơn hàng, xây dựng bị chặn bởi sức thi công.",
    "Vì vậy nguồn lực dồn vào xây dựng qua đầu tư công, vào chế biến khu vực FDI và một phần vào hàng tồn kho, đúng với việc tích lũy tài sản gánh tăng trưởng ở phía chi tiêu.",
-   "Đối chiếu hai phía: ở phía chi tiêu, khi tiêu dùng đã chạm trần, muốn quý IV đạt 12,5% thì tích lũy tài sản phải tăng 31–32%; phía sản xuất cho thấy nhà máy và công trường chỉ vừa chạm mức cần, còn dịch vụ cho người dân không theo kịp, nên trần cả năm khoảng 9,9%.",
-   "Điều đọng lại: trần thực tế của năm 2026 quanh 9,9–10%; đạt 10% đòi hỏi mọi ngành cùng chạm trần, nên xác suất chỉ khoảng 15–20%, và kịch bản tích cực của chúng tôi đã nằm sát trần."
+   "Đối chiếu hai phía: phía chi tiêu cho thấy động lực chính của quý IV là tích lũy tài sản; phía sản xuất cho thấy nhà máy và công trường đang chạy gần hết công suất, trần cả năm khoảng 9,9%.",
+   "Điều đọng lại: trần thực tế của năm 2026 quanh 9,9–10%, và kịch bản tích cực của chúng tôi đã nằm sát trần."
   ],
   "en": [
-   "The production-side ceiling: Q4 GDP at most about 12.3% and the full year about 9.9%, below what the 12.5% and 10% targets require.",
-   "The binding constraint is services for households: real earnings rise only about 4.9%, so services can reach about 11.6% against the 12.2% the target needs; this is the production-side mirror of consumption hitting its ceiling on the spending side.",
+   "The production-side ceiling: Q4 GDP at most about 12.3% and the full year about 9.9%.",
+   "The binding constraint is services for households: real earnings rise only about 4.9%, so services can reach about 11.6% (the 12.5% mark implies 12.2%); this is the production-side mirror of consumption hitting its ceiling on the spending side.",
    "Industry and construction reach the required 15.3% only if manufacturing, construction, mining and power all run at full stretch: manufacturing is capped by orders, construction by building capacity.",
    "So resources flow into construction through public investment, into FDI manufacturing and partly into inventories, matching capital formation carrying growth on the spending side.",
-   "Matching the two sides: on the spending side, with consumption at its ceiling, a 12.5% Q4 needs capital formation to grow 31–32%; on the production side factories and building sites only just reach what is needed and household services fall short, so the full-year ceiling is about 9.9%.",
-   "The takeaway: the realistic ceiling for 2026 is about 9.9–10%; 10% requires every sector at its ceiling, hence only a 15–20% probability, and our upside case already sits near that ceiling."
+   "Matching the two sides: the spending side shows capital formation is the main Q4 driver; the production side shows factories and building sites running close to full capacity, with a full-year ceiling of about 9.9%.",
+   "The takeaway: the realistic ceiling for 2026 is about 9.9–10%, and our upside case already sits near that ceiling."
   ],
-  "kl": "Theo sức làm ra, quý IV tối đa khoảng 12,3% và cả năm khoảng 9,9%: mục tiêu 10% khó đạt, nút thắt là dịch vụ cho người dân.",
-  "kl_en": "On production capacity, Q4 tops out near 12.3% and the year near 9.9%: the 10% target is unlikely, and household services are the bottleneck."
+  "kl": "Theo sức làm ra, quý IV tối đa khoảng 12,3% và cả năm khoảng 9,9%; ngành cần theo dõi nhất là dịch vụ cho người dân.",
+  "kl_en": "On production capacity, Q4 tops out near 12.3% and the year near 9.9%; household services are the sector to watch most."
  },
  {
   "table": "sens",
@@ -1102,19 +1100,19 @@
   "table": "nd",
   "id": "q4",
   "vi": [
-   "Đạt 12,5% trong quý IV đòi hỏi công nghiệp và xây dựng tăng khoảng 15,3%, cao hơn 2,8 điểm so quý III, và dịch vụ khoảng 12,2%, cao hơn 2,7 điểm: cả hai đều chưa từng đạt trong một quý gần đây.",
+   "Mốc 12,5% của quý IV tương ứng công nghiệp và xây dựng tăng khoảng 15,3%, cao hơn 2,8 điểm so quý III, và dịch vụ khoảng 12,2%, cao hơn 2,7 điểm (phép tính của TVN).",
    "Chúng tôi gán xác suất 55% cho kịch bản cơ sở, 20% cho kịch bản tích cực và 25% cho kịch bản tiêu cực, cùng bộ xác suất với bản phân tích chi tiêu; bình quân theo xác suất cho quý IV khoảng 11,1% và cả năm khoảng 9,6%.",
-   "Từ kịch bản cơ sở 11,24% lên 12,5% còn thiếu 1,26 điểm. Chỉ chế biến, chế tạo và nhóm dịch vụ khác đủ lớn để bù phần này mà tốc độ cần thêm còn trong tầm với, khoảng 5–6 điểm.",
-   "Điều đọng lại: 12,5% chỉ đạt được khi nhà máy, công trường và khu vực dịch vụ công cùng tăng tốc; thiếu một trong ba, mục tiêu gần như chắc chắn hụt."
+   "Mỗi điểm tăng thêm của chế biến, chế tạo bằng khoảng 0,245 điểm GDP quý IV, của nhóm dịch vụ khác khoảng 0,215 điểm: đây là hai ngành có sức kéo lớn nhất.",
+   "Điều đọng lại: nhà máy, công trường và khu vực dịch vụ công là ba động lực cần theo dõi nhất của quý IV."
   ],
   "en": [
-   "Reaching 12.5% in Q4 requires industry and construction to grow about 15.3%, 2.8 points above Q3, and services about 12.2%, 2.7 points higher: neither has been reached in any recent quarter.",
+   "The 12.5% Q4 mark corresponds to industry and construction growing about 15.3%, 2.8 points above Q3, and services about 12.2%, 2.7 points higher (TVN calculation).",
    "We assign 55% to the base case, 20% to the upside and 25% to the downside, the same probabilities as the spending-side analysis; the probability-weighted Q4 is about 11.1% and the full year about 9.6%.",
-   "From the 11.24% base case to 12.5% leaves 1.26 points. Only manufacturing and other services are large enough to close it with an extra 5–6 points of growth.",
-   "The takeaway: 12.5% is reachable only if factories, building sites and public services all accelerate together; missing one, the target is almost certainly missed."
+   "Each extra point of manufacturing growth adds about 0.245 points to Q4 GDP, and of other services about 0.215 points: the two sectors with the most pull.",
+   "The takeaway: factories, building sites and public services are the three drivers to watch most in Q4."
   ],
-  "kl": "Kịch bản cơ sở: quý IV khoảng 11,2%, cả năm khoảng 9,6%; xác suất đạt 12,5% chỉ khoảng 15–20%.",
-  "kl_en": "Base case: Q4 about 11.2%, full year about 9.6%; the chance of reaching 12.5% is only about 15–20%."
+  "kl": "Kịch bản cơ sở: quý IV khoảng 11,2%, cả năm khoảng 9,6% (xác suất 55%).",
+  "kl_en": "Base case: Q4 about 11.2%, full year about 9.6% (55% probability)."
  },
  {
   "table": "nd",
@@ -1124,14 +1122,14 @@
    "Sản lượng chạy nhanh hơn giá trị: sản lượng chế biến quý III tăng 15,3% nhưng giá trị tăng thêm của ngành chỉ tăng 12,28%, vì linh kiện nhập khẩu chiếm phần lớn giá trị đơn hàng.",
    "Tăng trưởng đến từ năng suất chứ không từ thêm người: việc làm chỉ tăng 1,4%, năng suất lao động tăng khoảng 8,5%, nhưng thu nhập thực của người lao động chỉ tăng khoảng 4,9%.",
    "Ghép hai phương pháp, chúng tôi ước khoảng 1,9–2,8 điểm trong 9,95% là tồn kho và tài sản quý: phần sản lượng đã làm ra nhưng chưa thành tiêu thụ hay nhà xưởng, máy móc.",
-   "Quý IV cần công nghiệp và xây dựng tăng khoảng 15,3% và dịch vụ khoảng 12,2% để đạt 12,5%; kịch bản cơ sở của chúng tôi theo ngành là 11,2% (xác suất 55%), đưa cả năm lên khoảng 9,6%; trần theo phía sản xuất là quý IV khoảng 12,3%, cả năm khoảng 9,9%."
+   "Mốc 12,5% của quý IV tương ứng công nghiệp và xây dựng tăng khoảng 15,3% và dịch vụ khoảng 12,2%; kịch bản cơ sở của chúng tôi theo ngành là 11,2% (xác suất 55%), đưa cả năm lên khoảng 9,6%; trần theo phía sản xuất là quý IV khoảng 12,3%, cả năm khoảng 9,9%."
   ],
   "en": [
    "Growth is narrowing: industry and construction's share of the gain rose to 51.57% (46.41% a year ago), while other services (property, education, health) fell from 23.3% to 17.9% of nine-month growth.",
    "Output runs ahead of value: manufacturing output rose 15.3% in Q3 but its value added only 12.28%, as imported components make up most of the order value.",
    "Growth comes from productivity, not more workers: jobs rose only 1.4%, productivity about 8.5%, but workers' real earnings only about 4.9%.",
    "Joining both methods, we estimate 1.9–2.8 points of the 9.95% are inventories and valuables: output already made but not yet consumption or plant and machinery.",
-   "Q4 needs industry and construction to grow about 15.3% and services about 12.2% to reach 12.5%; our sector base case is 11.2% (55% probability), taking the year to about 9.6%; the chance of 12.5% is about 15–20%."
+   "The 12.5% Q4 mark corresponds to industry and construction growing about 15.3% and services about 12.2%; our sector base case is 11.2% (55% probability), taking the year to about 9.6%; the production-side ceiling is Q4 about 12.3% and the full year about 9.9%."
   ],
   "kl": "Tăng nhanh nhưng hẹp và mỏng; theo dõi tồn kho, đơn hàng và thu nhập thực để biết tăng trưởng có bền hay không.",
   "kl_en": "Fast but narrow and thin; watch inventories, orders and real earnings to judge whether growth will last."
@@ -1460,9 +1458,9 @@
   "table": "cmp2",
   "vi": "Trần",
   "en": "Ceiling",
-  "ct": "Tích lũy tài sản phải tăng 31–32% để đạt 12,5%",
+  "ct": "Tích lũy tài sản tương ứng mốc 12,5%: khoảng 31–32%",
   "sx": "12,3% · 9,9%",
-  "ct_en": "Capital formation must grow 31–32% to reach 12.5%",
+  "ct_en": "Capital formation at the 12.5% mark: about 31–32%",
   "sx_en": "12.3% · 9.9%"
  },
  {

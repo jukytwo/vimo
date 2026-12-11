@@ -235,15 +235,15 @@
   "table": "brief",
   "id": "l2",
   "kind": "line",
-  "text": "Người dân chưa được chia phần tương xứng: thu nhập thực quý III chỉ tăng 4,87%; lạm phát tháng 11 hạ còn 3,14% nhờ xăng dầu, nhưng lãi vay thực vẫn dương khoảng 3,6–6,3 điểm.",
-  "text_en": "Households are not getting a matching share: Q3 real income rose only 4.87%; November inflation eased to 3.14% on cheaper fuel, but real lending rates are still about 3.6–6.3 points above zero."
+  "text": "Thu nhập thực quý III tăng 4,87%, chậm hơn năng suất lao động (khoảng 8,5%); lạm phát tháng 11 hạ còn 3,14% nhờ xăng dầu, lãi vay thực dương khoảng 3,6–6,3 điểm. Số cần theo dõi: thu nhập thực quý IV.",
+  "text_en": "Q3 real income rose 4.87%, slower than labour productivity (about 8.5%); November inflation eased to 3.14% on cheaper fuel, and real lending rates are about 3.6–6.3 points above zero. The number to watch: Q4 real income."
  },
  {
   "table": "brief",
   "id": "l3",
   "kind": "line",
-  "text": "Muốn quý IV đạt 12,5%, đầu tư phải tăng khoảng 31,5% so với 21,39% của quý III; kịch bản cơ sở của TVN là GDP quý IV 11–11,5%, cả năm 9,6–9,7%, nhưng hai tháng đầu quý IV đã nghiêng về Tích cực: IIP tháng 11 +18,6%, bán lẻ thực khoảng 13,6%.",
-  "text_en": "For Q4 to reach 12.5%, investment must grow about 31.5% versus 21.39% in Q3; TVN's base case is Q4 GDP of 11–11.5% and 9.6–9.7% for the year, but the first two months of Q4 lean Positive: November IIP +18.6%, real retail about 13.6%."
+  "text": "Theo công thức chi tiêu, mốc 12,5% tương ứng tích lũy tài sản tăng khoảng 31,5% (quý III: 21,39%). Kịch bản cơ sở của TVN: quý IV 11–11,5%, cả năm 9,6–9,7%; hai tháng đầu quý IV nghiêng về kịch bản Tích cực: IIP tháng 11 +18,6%, bán lẻ thực khoảng 13,6%.",
+  "text_en": "On the spending formula, the 12.5% mark corresponds to capital formation growth of about 31.5% (Q3: 21.39%). TVN's base case: Q4 11–11.5%, full year 9.6–9.7%; the first two months of Q4 lean towards the Positive case: November IIP +18.6%, real retail about 13.6%."
  },
  {
   "table": "brief",
@@ -263,8 +263,8 @@
   "table": "brief",
   "id": "k1",
   "kind": "kl",
-  "text": "GDP 2026 nhiều khả năng khoảng 9,6%, chưa tới mục tiêu 10%. Tăng trưởng là thật nhưng hẹp: dồn vào đầu tư, công nghiệp và vốn vay, còn thu nhập của người lao động đi sau.",
-  "text_en": "2026 GDP is likely about 9.6%, short of the 10% target. Growth is real but narrow: it leans on investment, industry and borrowing, while workers' incomes lag."
+  "text": "Kịch bản cơ sở của TVN cho GDP 2026 là khoảng 9,6%, mức cao nhất nhiều năm. Tăng trưởng là thật nhưng hẹp: dồn vào đầu tư, công nghiệp và vốn vay, còn thu nhập của người lao động đi sau.",
+  "text_en": "TVN's base case for 2026 GDP is about 9.6%, the highest in many years. Growth is real but narrow: it leans on investment, industry and borrowing, while workers' incomes lag."
  },
  {
   "table": "ratio",
@@ -314,9 +314,9 @@
   "warn": 2,
   "bad": 4,
   "unit": "điểm",
-  "text": "Năng suất mỗi lao động tăng trừ thu nhập thực mỗi lao động tăng. Trên 4 điểm là tăng trưởng chưa đến tay người lao động.",
+  "text": "Năng suất mỗi lao động tăng trừ thu nhập thực mỗi lao động tăng; đây là chỉ số TVN theo dõi mỗi quý, trên 4 điểm thì đèn chuyển đỏ.",
   "label_en": "Productivity vs real earnings gap",
-  "text_en": "Growth of output per worker minus growth of real earnings per worker. Above 4 points, growth is not reaching workers.",
+  "text_en": "Growth of output per worker minus growth of real earnings per worker; a gauge TVN tracks every quarter, red above 4 points.",
   "period": "Quý III/2026",
   "period_en": "Q3/2026",
   "mixed": false,
@@ -358,13 +358,13 @@
   "table": "alert",
   "id": "q4",
   "order": 6,
-  "label": "Khoảng cách tới mục tiêu quý IV",
+  "label": "I tương ứng mốc quý IV so với quý gần nhất",
   "warn": 3,
   "bad": 8,
   "unit": "điểm",
-  "text": "Mức I cần tăng để đạt mục tiêu trừ mức I tăng của quý gần nhất.",
-  "label_en": "Gap to the Q4 target",
-  "text_en": "Required growth of I to hit the target minus I growth in the latest quarter.",
+  "text": "Mức tăng I tương ứng mốc kế hoạch quý IV trừ mức I tăng của quý gần nhất.",
+  "label_en": "I at the Q4 plan mark versus the latest quarter",
+  "text_en": "Growth of I implied by the Q4 plan mark minus I growth in the latest quarter.",
   "period": "Quý III/2026",
   "period_en": "Q3/2026",
   "mixed": false,
@@ -921,8 +921,8 @@
   "extra_en": null,
   "nghia": "Tốc độ tăng sản lượng quý IV, đã loại yếu tố giá.",
   "nghia_en": "Q4 output growth after price effects.",
-  "visao": "Muốn cả năm đạt 10%, quý IV phải tăng khoảng 12,5%.",
-  "visao_en": "For 10% for the year, Q4 needs about 12.5%.",
+  "visao": "Kế hoạch cả năm 10% tương ứng mức tăng quý IV khoảng 12,5% (Cục Thống kê).",
+  "visao_en": "The 10% full-year plan corresponds to Q4 growth of about 12.5% (GSO).",
   "ah": "Câu trả lời cho mục tiêu tăng trưởng 2026.",
   "ah_en": "The answer on the 2026 growth target.",
   "page": "p8",
@@ -1159,10 +1159,10 @@
   "extra_en": null,
   "nghia": "Tốc độ tăng của nhà máy và công trường trong quý IV.",
   "nghia_en": "Growth of factories and building sites in Q4.",
-  "visao": "Muốn quý IV đạt 12,5% cần khoảng 15,3%, sát trần khoảng 15,4%.",
-  "visao_en": "A 12.5% Q4 needs about 15.3%, right at the ceiling of about 15.4%.",
-  "ah": "Cho biết đơn hàng và giải ngân đầu tư công có kịp không.",
-  "ah_en": "Shows whether orders and public investment arrive in time.",
+  "visao": "Mốc 12,5% của quý IV tương ứng khoảng 15,3%, sát trần khoảng 15,4%.",
+  "visao_en": "The 12.5% Q4 mark corresponds to about 15.3%, right at the ceiling of about 15.4%.",
+  "ah": "Cho biết nhịp đơn hàng và giải ngân đầu tư công.",
+  "ah_en": "Shows the pace of orders and public investment disbursement.",
   "page": "p11",
   "target": null,
   "order": "18.1"
@@ -1193,8 +1193,8 @@
   "extra_en": null,
   "nghia": "Tốc độ tăng của thương mại, vận tải, tài chính và dịch vụ cho người dân.",
   "nghia_en": "Growth of trade, transport, finance and household services.",
-  "visao": "Mục tiêu cần khoảng 12,2% nhưng trần khoảng 11,6%: đây là nút thắt của cả năm.",
-  "visao_en": "The target needs about 12.2% but the ceiling is about 11.6%: the bottleneck for the year.",
+  "visao": "Mốc 12,5% tương ứng khoảng 12,2%, trần khoảng 11,6%: đây là ngành cần theo dõi nhất của cả năm.",
+  "visao_en": "The 12.5% mark corresponds to about 12.2%, against a ceiling of about 11.6%: the sector to watch most this year.",
   "ah": "Sức mua của người dân và lợi nhuận ngành bán lẻ, lưu trú, ăn uống.",
   "ah_en": "Household purchasing power and profits in retail, hotels and restaurants.",
   "page": "p11",
@@ -1569,7 +1569,7 @@
   "page": "p3",
   "card": "ma-tran",
   "t": 781,
-  "cue": "Chúng tôi không tin hay nghi theo cảm tính, mà đối chiếu GDP với 22 cặp số liệu độc lập, những số liệu khó làm đẹp cùng ",
+  "cue": "Chúng tôi đối chiếu GDP với 22 cặp số liệu được đo độc lập.",
   "url": "https://youtu.be/A37MnmmNJIc"
  },
  {
@@ -1677,7 +1677,7 @@
   "page": "p7",
   "card": "can-bao-nhieu",
   "t": 2305,
-  "cue": "Bây giờ, hãy dùng chính công thức GDP để trả lời câu hỏi mà ai cũng muốn biết: quý 4 có đạt 12,5% không?",
+  "cue": "Bây giờ, hãy dùng chính công thức GDP để trả lời câu hỏi mà ai cũng muốn biết: quý 4 sẽ tăng bao nhiêu?",
   "url": "https://youtu.be/A37MnmmNJIc"
  },
  {
@@ -1695,7 +1695,7 @@
   "page": "p7",
   "card": "xac-suat",
   "t": 2503,
-  "cue": "Vì thế, chúng tôi chỉ gán xác suất 15 đến 20% cho mục tiêu 12,5%.",
+  "cue": "Vì thế, kịch bản cơ sở của chúng tôi là quý IV 11 đến 11,5%, cả năm 9,6 đến 9,7%.",
   "url": "https://youtu.be/A37MnmmNJIc"
  },
  {
@@ -2120,8 +2120,8 @@
   "table": "concl",
   "id": "kl_p1",
   "page": "p1",
-  "text": "GDP 2026 nhiều khả năng khoảng 9,6%, chưa tới mục tiêu 10%. Cả hai phương pháp cùng xác nhận tăng trưởng quý III là thật, nhưng hẹp: dồn vào đầu tư, công nghiệp và vốn vay, còn thu nhập thực mỗi lao động chỉ tăng 4,87%.",
-  "text_en": "2026 GDP is likely about 9.6%, short of the 10% target. Both methods confirm Q3 growth is real but narrow: it leans on investment, industry and borrowing, while real earnings per worker rose only 4.87%."
+  "text": "Kịch bản cơ sở của TVN cho GDP 2026 là khoảng 9,6%, mức cao nhất nhiều năm. Cả hai phương pháp cùng xác nhận tăng trưởng quý III là thật, nhưng hẹp: dồn vào đầu tư, công nghiệp và vốn vay, còn thu nhập thực mỗi lao động chỉ tăng 4,87%.",
+  "text_en": "TVN's base case for 2026 GDP is about 9.6%, the highest in many years. Both methods confirm Q3 growth is real but narrow: it leans on investment, industry and borrowing, while real earnings per worker rose only 4.87%."
  },
  {
   "table": "concl",
@@ -2148,8 +2148,8 @@
   "table": "concl",
   "id": "kl_p4",
   "page": "p4",
-  "text": "Người lao động chưa được chia tương xứng: năng suất mỗi lao động tăng khoảng 8,5% nhưng thu nhập thực mỗi lao động chỉ 4,87%, và lạm phát dồn vào khoản thiết yếu khiến hộ thu nhập thấp chịu thiệt hơn.",
-  "text_en": "Workers are not getting a matching share: output per worker rose about 8.5% but real earnings per worker only 4.87%, and inflation concentrated in essentials hurts low-income households more."
+  "text": "Năng suất mỗi lao động tăng khoảng 8,5%, thu nhập thực mỗi lao động tăng 4,87%; thu hẹp khoảng cách này là điểm cần theo dõi. Lạm phát dồn vào khoản thiết yếu khiến hộ thu nhập thấp chịu thiệt hơn.",
+  "text_en": "Output per worker rose about 8.5% and real earnings per worker 4.87%; narrowing this gap is the point to watch. Inflation concentrated in essentials hurts low-income households more."
  },
  {
   "table": "concl",
@@ -2169,8 +2169,8 @@
   "table": "concl",
   "id": "kl_p7",
   "page": "p7",
-  "text": "Kịch bản cơ sở (xác suất 55%): quý IV 11–11,5%, cả năm 9,6–9,7%. Mục tiêu 10% cần quý IV khoảng 12,5%, vượt trần sức làm ra khoảng 12,3%, nên xác suất đạt chỉ khoảng 15–20%.\nSau hai tháng đầu quý IV, cả bốn chỉ số theo dõi đều nằm ở phía Tích cực.\nIIP tháng 10 và 11 tăng 15,0% và 18,6%, cao hơn dải Tích cực 13–14%.\nPMI bình quân hai tháng 52,2, trong dải Tích cực 52–53.\nBán lẻ thực khoảng 9,6% và 13,6% (TVN tính), cao hơn mức Tích cực 8%.\nCPI hạ còn 3,14% trong tháng 11 nhờ xăng dầu, thấp hơn cả dải Tích cực 4,5–4,8% cho tháng 12.\nTVN giữ xác suất đến khi có GDP quý IV (khoảng 06/01/2027), vì sản lượng công nghiệp tăng nhanh chưa chắc chuyển hết thành giá trị tăng thêm khi linh kiện nhập khẩu tăng mạnh.\nRủi ro còn lại là đơn hàng xuất khẩu mới và việc làm trong PMI cùng giảm tháng thứ tư.",
-  "text_en": "Base case (55% probability): Q4 11–11.5%, full year 9.6–9.7%. The 10% target needs Q4 near 12.5%, above the production ceiling of about 12.3%, so the odds are only about 15–20%.\nAfter the first two months of Q4, all four tracking indicators sit on the Positive side.\nIIP rose 15.0% in October and 18.6% in November, above the Positive band of 13–14%.\nThe two-month PMI average is 52.2, inside the Positive band of 52–53.\nReal retail sales grew about 9.6% and 13.6% (TVN estimate), above the Positive level of 8%.\nCPI eased to 3.14% in November on cheaper fuel, below even the Positive band of 4.5–4.8% for December.\nTVN keeps the probabilities until Q4 GDP is out (around 06/01/2027), because fast industrial output may not fully turn into value added while imported components grow strongly.\nThe remaining risk: new export orders and PMI employment have both fallen for a fourth month."
+  "text": "Kịch bản cơ sở (xác suất 55%): quý IV 11–11,5%, cả năm 9,6–9,7%. Kế hoạch cả năm 10% tương ứng quý IV khoảng 12,5%; trần sức làm ra theo tính toán của TVN khoảng 12,3%.\nSau hai tháng đầu quý IV, cả bốn chỉ số theo dõi đều nằm ở phía Tích cực.\nIIP tháng 10 và 11 tăng 15,0% và 18,6%, cao hơn dải Tích cực 13–14%.\nPMI bình quân hai tháng 52,2, trong dải Tích cực 52–53.\nBán lẻ thực khoảng 9,6% và 13,6% (TVN tính), cao hơn mức Tích cực 8%.\nCPI hạ còn 3,14% trong tháng 11 nhờ xăng dầu, thấp hơn cả dải Tích cực 4,5–4,8% cho tháng 12.\nTVN giữ xác suất đến khi có GDP quý IV (khoảng 06/01/2027), vì sản lượng công nghiệp tăng nhanh chưa chắc chuyển hết thành giá trị tăng thêm khi linh kiện nhập khẩu tăng mạnh.\nRủi ro còn lại là đơn hàng xuất khẩu mới và việc làm trong PMI cùng giảm tháng thứ tư.",
+  "text_en": "Base case (55% probability): Q4 11–11.5%, full year 9.6–9.7%. The 10% full-year plan corresponds to Q4 near 12.5%; TVN's estimate of the production ceiling is about 12.3%.\nAfter the first two months of Q4, all four tracking indicators sit on the Positive side.\nIIP rose 15.0% in October and 18.6% in November, above the Positive band of 13–14%.\nThe two-month PMI average is 52.2, inside the Positive band of 52–53.\nReal retail sales grew about 9.6% and 13.6% (TVN estimate), above the Positive level of 8%.\nCPI eased to 3.14% in November on cheaper fuel, below even the Positive band of 4.5–4.8% for December.\nTVN keeps the probabilities until Q4 GDP is out (around 06/01/2027), because fast industrial output may not fully turn into value added while imported components grow strongly.\nThe remaining risk: new export orders and PMI employment have both fallen for a fourth month."
  },
  {
   "table": "concl",
@@ -2625,8 +2625,8 @@
   "q4": 12.5,
   "q4_t": "khoảng 12,5%",
   "q4_t_en": "about 12.5%",
-  "note": "Mức quý IV cần đạt để cả năm tăng 10%, theo báo cáo TVN.",
-  "note_en": "The Q4 rate needed for 10% for the year, per the TVN report.",
+  "note": "Mức quý IV tương ứng kế hoạch cả năm 10%, theo tính toán của TVN.",
+  "note_en": "The Q4 rate implied by the 10% full-year plan, per TVN's calculation.",
   "table": "fcorg"
  },
  {
