@@ -20,6 +20,9 @@
     EMB = /jukytwo\.github\.io|127\.0\.0\.1|localhost/.test(par);
   }
   if (EMB) H.classList.add('vmx-embed');
+  /* 17/12/2026 (đánh giá app Insight mục 10): chỉ khi có embed=1 mới ẩn thanh mục của trang này, vì app đã có hai tầng tab;
+     trang "Mở đủ trang Vĩ mô" (bantin/xem/?p=vimo) không truyền embed=1 nên vẫn còn thanh mục */
+  if (/[?&]embed=1(?:&|$)/.test(location.search)) H.classList.add('vmx-mot');
   var mob = function () { return W.innerWidth <= 760; };
 
   var css = [
@@ -68,6 +71,7 @@
     '.vmx-wait-hide{display:none!important}',
     '.vmx-wnote{font-size:12.5px;color:var(--color-muted,#5b6577);margin:6px 0 0;font-weight:600}',
     /* nhúng trong TVN Insight */
+    'html.vmx-embed.vmx-mot .app-bar,html.vmx-embed.vmx-mot .vm-tabs{display:none!important}',
     'html.vmx-embed .vm-top .vm-logo,html.vmx-embed #vmBack,html.vmx-embed #vmBackF,html.vmx-embed .qa-fab{display:none!important}',
     /* 15/11/2026: thanh mục con chia đều các ô (biểu tượng trên, chữ dưới), không cuộn ngang nên không còn cắt chữ "Người dân" */
     '@media(max-width:760px){html.vmx-embed .app-bar{display:grid!important;grid-template-columns:none!important;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);position:sticky!important;top:0!important;bottom:auto!important;left:auto;right:auto;z-index:75;overflow:visible!important;gap:2px!important;padding:4px!important;border-top:0!important;border-bottom:3px solid #c8992f!important;box-shadow:0 10px 24px -14px rgba(0,0,0,.55)!important;scrollbar-width:none}',
