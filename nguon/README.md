@@ -24,7 +24,7 @@ Hai bản trên claude.ai dùng đường dẫn clip đầy đủ (`https://juky
    - Bản offline: Artifact publish, url bản offline, file_path `nguon/out/offline.html`.
    - Dashboard, với mỗi bộ đã đổi: ArtifactData get `datasets/<bộ>` (lấy version và id tài sản cũ trong source.url); Artifact publish url dashboard, asset true, file_path `nguon/out/dashboard/<bộ>.json`; ArtifactData update `datasets/<bộ>` với `{"source": {"kind": "file", "name": "<bộ>.json", "url": "/_blob/<id mới>"}, "updated": {"at": "<giờ ISO +07:00>", "by": "Claude"}}` và if_version; xong mới xóa tài sản cũ.
 6. Đối chiếu sau khi đăng: đọc lại hai trang claude.ai, chạy `python3 nguon/dung.py --kiem <web.html đã lưu> <offline.html đã lưu>`.
-7. Số liệu tháng mới (Cục Thống kê công bố khoảng ngày 6 hằng tháng): ngoài `nguon/data`, nhãn tháng của CPI còn viết cứng ở bốn nơi, phải đổi theo: `index.html`, `nguon/khung/web.html.txt`, `nguon/khung/offline.html.txt` (dải số đầu trang "CPI tháng N"/"Sep CPI", câu Hỏi đáp "CPI tháng N tăng", "Lạm phát tháng N là" và bản tiếng Anh) và dashboard (bộ `files`: `index.html` dải số, `qa.js` ba câu Hỏi đáp). Câu mới không có trường `_en` thì thêm mẫu vào `i18n.json` (số thay bằng `#`). Số tháng lấy từ kho độc lập web Vĩ mô KQKD (`C:\hermes\tvn-vimo-kqkd-web\du_lieu\kho_doc_lap`, đọc bằng tvn-trading-venv) và đối chiếu WiData MCP. Làm lần đầu ngày 06/11/2026 cho số tháng 10.
+7. Số liệu tháng mới (Cục Thống kê công bố khoảng ngày 6 hằng tháng): ngoài `nguon/data`, nhãn tháng của CPI còn viết cứng ở bốn nơi, phải đổi theo: `index.html`, `nguon/khung/web.html.txt`, `nguon/khung/offline.html.txt` (dải số đầu trang "CPI tháng N"/"Sep CPI", câu Hỏi đáp "CPI tháng N tăng", "Lạm phát tháng N là" và bản tiếng Anh) và dashboard (bộ `files`: `index.html` dải số, `qa.js` ba câu Hỏi đáp). Câu mới không có trường `_en` thì thêm mẫu vào `i18n.json` (số thay bằng `#`). Số tháng lấy từ kho độc lập web Vĩ mô KQKD (`C:\hermes\tvn-vimo-kqkd-web\du_lieu\kho_doc_lap`, đọc bằng tvn-trading-venv), đối chiếu thông cáo Cục Thống kê (từ 06/12/2026 không dùng WiData). Làm lần đầu ngày 06/11/2026 cho số tháng 10.
 
 ## Sửa giao diện
 
@@ -32,9 +32,9 @@ Hai bản trên claude.ai dùng đường dẫn clip đầy đủ (`https://juky
 - Web app và bản offline: sửa `nguon/khung/<bản>.html.txt`, giữ đúng một chỗ `__VM_DATA__`. Đuôi `.txt` để GitHub Pages không chạy khung như một trang.
 - Rồi chạy dựng, kiểm, commit, đăng như trên.
 
-## Bảng số WiData trên các bản claude.ai
+## Bảng số vĩ mô đầy đủ, dự báo tổ chức (tên tệp `widata.*` giữ từ bản WiData 30/10/2026)
 
-`vm-widata.js` và `widata.json` ở gốc kho là nguồn của "Bảng số vĩ mô đầy đủ" và "Dự báo của các tổ chức". Bản GitHub tự tải `widata.json`; ba bản trên claude.ai không tự tải tệp được nên `dung.py` nhúng sẵn số (`window.__vmWidataSo`) vào web app, bản offline và xuất `nguon/out/dashboard_files/` (vm-ui.js, vm-widata.js, widata.js) cho dashboard. Đổi `widata.json` thì chạy dựng và đăng lại các bản.
+`vm-widata.js` và `widata.json` ở gốc kho là nguồn của "Bảng số vĩ mô đầy đủ" và "Dự báo của các tổ chức". Từ 19/12/2026 `widata.json` do `C:\hermes\tvn-vimo-kqkd-web\nguon\xuat_trang_vimo.py` xuất từ kho số liệu vĩ mô TVN (Cục Thống kê, NHNN, Vietcombank, S&P Global, VBMA, data.vietnambiz.vn; mỗi ô có trường `ng` nguồn gốc, mỗi nhóm có `thieu` chỉ tiêu chưa có số từ nguồn gốc) và `nguon/du_bao_to_chuc.json` (dự báo từ báo cáo công khai của chính tổ chức, có ngày công bố). Tác vụ TVN-VimoTrang-0830/1700/2300 trên laptop (`nguon/day_trang_vimo.ps1`) xuất lại và đẩy `widata.json` khi số đổi; bản GitHub tự mới, ba bản claude.ai là bản chụp lúc đăng. Bản GitHub tự tải `widata.json`; ba bản trên claude.ai không tự tải tệp được nên `dung.py` nhúng sẵn số (`window.__vmWidataSo`) vào web app, bản offline và xuất `nguon/out/dashboard_files/` (vm-ui.js, vm-widata.js, widata.js) cho dashboard. Đổi `widata.json` thì chạy dựng và đăng lại các bản.
 
 ## Dashboard
 
@@ -43,4 +43,4 @@ Người chưa đăng nhập claude.ai mở dashboard sẽ thấy trang trống 
 
 ## Mã nguồn đọc được (bản cũ)
 
-Bộ mã chưa làm rối nằm trong dashboard, bộ `files` (index.html, tools.js, i18n.js, ux.js, share.js, report.js, qa.js, extra.js) và bộ `kit` (build_app.py, build_offline.py, build_gh.py, protect.py, ...). Bộ này dừng ở khoảng 23/10/2026: thiếu các sửa đổi sau đó (khung TVN Insight, sửa giao diện 27/10, sửa nền tối, Bảng số WiData, kết luận xuống dòng theo câu...). KHÔNG dựng lại trang từ bộ này, vì làm thế sẽ mất các sửa đổi trên. Gộp bộ này về khớp với bản đang chạy là việc của đợt dọn mã tiếp theo.
+Bộ mã chưa làm rối nằm trong dashboard, bộ `files` (index.html, tools.js, i18n.js, ux.js, share.js, report.js, qa.js, extra.js) và bộ `kit` (build_app.py, build_offline.py, build_gh.py, protect.py, ...). Bộ này dừng ở khoảng 23/10/2026: thiếu các sửa đổi sau đó (khung TVN Insight, sửa giao diện 27/10, sửa nền tối, Bảng số vĩ mô đầy đủ, kết luận xuống dòng theo câu...). KHÔNG dựng lại trang từ bộ này, vì làm thế sẽ mất các sửa đổi trên. Gộp bộ này về khớp với bản đang chạy là việc của đợt dọn mã tiếp theo.
