@@ -245,10 +245,10 @@
   "unit": "%",
   "period": "Tháng 11/2026",
   "upd": "2026-12-09",
-  "read": "Nhanh hơn tháng 10 (15,6%, số đã điều chỉnh) và nhịp quý III (14,8%); chế biến, chế tạo tăng 19,3%: phía sản xuất quý IV đang chạy nhanh.",
+  "read": "Nhanh hơn tháng 10 (khoảng 15,6%, TVN tính từ chỉ số Cục Thống kê công bố lại; công bố lần đầu 15,0%) và nhịp quý III (14,8%); chế biến, chế tạo tăng 19,3%: phía sản xuất quý IV đang chạy nhanh.",
   "tone": "good",
   "label_en": "Industrial production (IIP)",
-  "read_en": "Faster than October (15.6%, revised) and the Q3 pace (14.8%); manufacturing up 19.3%: Q4 output is running fast.",
+  "read_en": "Faster than October (about 15.6%, TVN estimate from the Statistics Office's restated index; first reported 15.0%) and the Q3 pace (14.8%); manufacturing up 19.3%: Q4 output is running fast.",
   "period_en": "Nov 2026"
  },
  {

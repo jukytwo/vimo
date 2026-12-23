@@ -20,8 +20,8 @@
   "id": "next",
   "label": "Lần cập nhật tới",
   "value": null,
-  "text": "Số liệu tháng 12, quý IV và cả năm 2026 dự kiến công bố ngày 03/01/2027",
-  "text_en": "December, Q4 and full-year 2026 data expected 03/01/2027"
+  "text": "Số liệu tháng 12, quý IV và cả năm 2026 dự kiến công bố ngày 03/01/2027 (Chủ nhật, có thể dời sang 04/01)",
+  "text_en": "December, Q4 and full-year 2026 data expected 03/01/2027 (a Sunday, may move to 04/01)"
  },
  {
   "table": "info",
@@ -806,7 +806,7 @@
   "date": "2027-01-03",
   "date_end": "2027-01-03",
   "event": "GDP quý IV và cả năm 2026",
-  "why": "Câu trả lời cho mục tiêu 10%: GDP theo chi tiêu và theo ba khu vực sản xuất; mọi đèn và nhận định cập nhật theo quý mới.",
+  "why": "Câu trả lời cho mục tiêu 10%: GDP theo chi tiêu và theo ba khu vực sản xuất; mọi đèn và nhận định cập nhật theo quý mới. Ngày 03/01 là Chủ nhật, có thể dời sang 04/01.",
   "lights": "q4,gap,nx",
   "event_en": "Q4 and full-year 2026 GDP"
  },
@@ -2169,8 +2169,8 @@
   "table": "concl",
   "id": "kl_p7",
   "page": "p7",
-  "text": "Kịch bản cơ sở (xác suất 55%): quý IV 11–11,5%, cả năm 9,6–9,7%. Kế hoạch cả năm 10% tương ứng quý IV khoảng 12,5%; trần sức làm ra theo tính toán của TVN khoảng 12,3%.\nSau hai tháng đầu quý IV, cả bốn chỉ số theo dõi đều nằm ở phía Tích cực.\nIIP tháng 10 và 11 tăng 15,6% và 18,6%, cao hơn dải Tích cực 13–14%.\nPMI bình quân hai tháng 52,2, trong dải Tích cực 52–53.\nBán lẻ thực khoảng 9,6% và 13,6% (TVN tính), cao hơn mức Tích cực 8%.\nCPI hạ còn 3,14% trong tháng 11 nhờ xăng dầu, thấp hơn cả dải Tích cực 4,5–4,8% cho tháng 12.\nTVN giữ xác suất đến khi có GDP quý IV (dự kiến 03/01/2027), vì sản lượng công nghiệp tăng nhanh chưa chắc chuyển hết thành giá trị tăng thêm khi linh kiện nhập khẩu tăng mạnh.\nRủi ro còn lại là đơn hàng xuất khẩu mới và việc làm trong PMI cùng giảm tháng thứ tư.",
-  "text_en": "Base case (55% probability): Q4 11–11.5%, full year 9.6–9.7%. The 10% full-year plan corresponds to Q4 near 12.5%; TVN's estimate of the production ceiling is about 12.3%.\nAfter the first two months of Q4, all four tracking indicators sit on the Positive side.\nIIP rose 15.6% in October and 18.6% in November, above the Positive band of 13–14%.\nThe two-month PMI average is 52.2, inside the Positive band of 52–53.\nReal retail sales grew about 9.6% and 13.6% (TVN estimate), above the Positive level of 8%.\nCPI eased to 3.14% in November on cheaper fuel, below even the Positive band of 4.5–4.8% for December.\nTVN keeps the probabilities until Q4 GDP is out (expected 03/01/2027), because fast industrial output may not fully turn into value added while imported components grow strongly.\nThe remaining risk: new export orders and PMI employment have both fallen for a fourth month."
+  "text": "Kịch bản cơ sở (xác suất 55%): quý IV 11–11,5%, cả năm 9,6–9,7%. Kế hoạch cả năm 10% tương ứng quý IV khoảng 12,5%; trần sức làm ra theo tính toán của TVN khoảng 12,3%.\nSau hai tháng đầu quý IV, cả bốn chỉ số theo dõi đều nằm ở phía Tích cực.\nIIP tháng 10 và 11 tăng khoảng 15,6% (TVN tính từ chỉ số công bố lại) và 18,6%, cao hơn dải Tích cực 13–14%.\nPMI bình quân hai tháng 52,2, trong dải Tích cực 52–53.\nBán lẻ thực khoảng 9,6% và 13,6% (TVN tính), cao hơn mức Tích cực 8%.\nCPI hạ còn 3,14% trong tháng 11 nhờ xăng dầu, thấp hơn cả dải Tích cực 4,5–4,8% cho tháng 12.\nTVN giữ xác suất đến khi có GDP quý IV (dự kiến 03/01/2027), vì sản lượng công nghiệp tăng nhanh chưa chắc chuyển hết thành giá trị tăng thêm khi linh kiện nhập khẩu tăng mạnh.\nRủi ro còn lại là đơn hàng xuất khẩu mới và việc làm trong PMI cùng giảm tháng thứ tư.",
+  "text_en": "Base case (55% probability): Q4 11–11.5%, full year 9.6–9.7%. The 10% full-year plan corresponds to Q4 near 12.5%; TVN's estimate of the production ceiling is about 12.3%.\nAfter the first two months of Q4, all four tracking indicators sit on the Positive side.\nIIP rose about 15.6% in October (TVN estimate from the restated index) and 18.6% in November, above the Positive band of 13–14%.\nThe two-month PMI average is 52.2, inside the Positive band of 52–53.\nReal retail sales grew about 9.6% and 13.6% (TVN estimate), above the Positive level of 8%.\nCPI eased to 3.14% in November on cheaper fuel, below even the Positive band of 4.5–4.8% for December.\nTVN keeps the probabilities until Q4 GDP is out (expected 03/01/2027), because fast industrial output may not fully turn into value added while imported components grow strongly.\nThe remaining risk: new export orders and PMI employment have both fallen for a fourth month."
  },
  {
   "table": "concl",
@@ -2564,8 +2564,8 @@
   "nghia_en": "IMF's full-year 2026 growth forecast in the October 2026 World Economic Outlook; a forecast, not an official figure.",
   "visao": "IMF nâng 0,9 điểm so với bản tháng 7. Mức 8,4% vẫn thấp hơn 9,01% của 9 tháng: theo trọng số 0,722 và 0,278 (TVN tính), cả năm 8,4% ngụ ý quý IV chỉ khoảng 6,8%. Chúng tôi chưa xác minh được IMF chốt số liệu đến ngày nào.",
   "visao_en": "Up 0.9 points from July. 8.4% is still below the 9.01% for nine months: with weights of 0.722 and 0.278 (TVN calculation), a full year of 8.4% implies Q4 of only about 6.8%. We have not verified the IMF's data cut-off date.",
-  "ah": "Kịch bản cơ sở của TVN (khoảng 9,6% cả năm) cao hơn IMF; khác biệt nằm ở giả định quý IV. Số tháng 10 ngày 06/11 là phép thử đầu tiên.",
-  "ah_en": "TVN's base case (about 9.6% for the year) is above the IMF; the difference is the Q4 assumption. October data on 6 November are the first test.",
+  "ah": "Kịch bản cơ sở của TVN (khoảng 9,6% cả năm) cao hơn IMF; khác biệt nằm ở giả định quý IV. Số tháng 10 ngày 03/11 là phép thử đầu tiên.",
+  "ah_en": "TVN's base case (about 9.6% for the year) is above the IMF; the difference is the Q4 assumption. October data on 3 November are the first test.",
   "page": "p7",
   "order": 23
  },
@@ -2894,8 +2894,8 @@
   "extra_en": "+3.6% m/m; 11 months +13.0%; manufacturing +19.3%",
   "nghia": "Mức tăng sản lượng công nghiệp so cùng kỳ.",
   "nghia_en": "Industrial output growth versus a year earlier.",
-  "visao": "IIP tăng 18,6% so cùng kỳ, nhanh hơn 15,6% của tháng 10 (đã điều chỉnh, công bố lần đầu 15,0%) và vượt xa giả định 10–12% cho quý IV của kịch bản cơ sở; chế biến, chế tạo +19,3%, điện +19,8%. 11 tháng IIP tăng 13,0%, cao nhất cùng kỳ 2019–2026. Nguồn: Cục Thống kê, công bố 03/12/2026.",
-  "visao_en": "IIP rose 18.6% y/y, faster than October's 15.6% (revised from 15.0%) and well above the 10–12% Q4 assumption of the base case; manufacturing +19.3%, power +19.8%. Over 11 months IIP is up 13.0%, the highest for the period in 2019–2026. Source: Statistics Office, released 3 Dec 2026.",
+  "visao": "IIP tăng 18,6% so cùng kỳ, nhanh hơn khoảng 15,6% của tháng 10 (TVN tính từ chỉ số Cục Thống kê công bố lại; công bố lần đầu 15,0%) và vượt xa giả định 10–12% cho quý IV của kịch bản cơ sở; chế biến, chế tạo +19,3%, điện +19,8%. 11 tháng IIP tăng 13,0%, cao nhất cùng kỳ 2019–2026. Nguồn: Cục Thống kê, công bố 03/12/2026.",
+  "visao_en": "IIP rose 18.6% y/y, faster than October's roughly 15.6% (TVN estimate from the Statistics Office's restated index; first reported 15.0%) and well above the 10–12% Q4 assumption of the base case; manufacturing +19.3%, power +19.8%. Over 11 months IIP is up 13.0%, the highest for the period in 2019–2026. Source: Statistics Office, released 3 Dec 2026.",
   "ah": "Phía sản xuất quý IV chạy nhanh, đỡ mục tiêu GDP quý IV.",
   "ah_en": "Q4 production is running fast, supporting the Q4 GDP goal.",
   "page": "p4",
@@ -3365,6 +3365,16 @@
   "target": "x-cal",
   "text": "Lịch số liệu chuyển sang kỳ tháng 11: thêm nhập khẩu, cán cân, lạm phát cơ bản, FDI giải ngân 26,80 tỷ USD (+13,6%), giải ngân đầu tư công khoảng 84% kế hoạch, khách quốc tế 2,02 triệu lượt",
   "text_en": "Data calendar moves to November: adds imports, trade balance, core inflation, FDI disbursed USD 26.80bn (+13.6%), public investment about 84% of plan, 2.02 million foreign visitors"
+ },
+ {
+  "table": "changes",
+  "id": "u20261223",
+  "upd": "2026-12-23",
+  "kind": "data",
+  "page": "p7",
+  "target": "x-q4",
+  "text": "Đính chính: IIP tháng 10 khoảng 15,6%, TVN tính từ chỉ số Cục Thống kê công bố lại (công bố lần đầu 15,0%); GDP quý IV dự kiến công bố 03/01/2027, trước ghi 06/01; tín dụng 16,69% so cùng kỳ là số đến 30/9",
+  "text_en": "Correction: October IIP about 15.6%, TVN estimate from the Statistics Office's restated index (first reported 15.0%); Q4 GDP expected 03/01/2027, previously shown as 06/01; the 16.69% year-on-year credit figure is as of 30/9"
  },
  {
   "table": "datacal",

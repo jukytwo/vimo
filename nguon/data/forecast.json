@@ -54,7 +54,7 @@
  {
   "table": "q4",
   "indicator": "IIP quý IV",
-  "latest": "Tháng 10: +15,6%; tháng 11: +18,6%",
+  "latest": "Tháng 10: khoảng +15,6% [TVN]; tháng 11: +18,6%",
   "co_so": "+10–12%",
   "tich_cuc": "+13–14%",
   "tieu_cuc": "+7–9%",
@@ -381,14 +381,14 @@
   "table": "q4_months",
   "id": "m10",
   "label": "Tháng 10",
-  "release": "06/11/2026",
+  "release": "03/11/2026",
   "label_en": "October"
  },
  {
   "table": "q4_months",
   "id": "m11",
   "label": "Tháng 11",
-  "release": "06/12/2026",
+  "release": "03/12/2026",
   "label_en": "November"
  },
  {
