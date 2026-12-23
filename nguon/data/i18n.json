@@ -4050,5 +4050,13 @@
  {
   "vi": "Quý IV/2026 (mốc kế hoạch)",
   "en": "Q4/2026 (plan mark)"
+ },
+ {
+  "vi": "IIP tháng # #% (tháng # #%, số đã điều chỉnh); PMI # (tháng #: #), còn trên # nhưng hạ tốc; đơn hàng xuất khẩu mới giảm tháng thứ tư",
+  "en": "IIP in month # #% (month # #%, revised); PMI # (month #: #), still above # but growth eased; new export orders fell for a fourth month"
+ },
+ {
+  "vi": "Tín dụng đến #/# #% so cùng kỳ và GDP danh nghĩa ước #–#% (Tín dụng nhanh hơn GDP danh nghĩa)",
+  "en": "Credit to #/# #% year on year and nominal GDP est. #–#% (credit outpacing nominal GDP)"
  }
 ]

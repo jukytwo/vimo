@@ -1313,19 +1313,20 @@ html[lang="en"] .vm-tick .sv,html:not([lang="en"]) .vm-tick .se{display:none}
       if (!t.querySelector('td.wait') || t.__vmxq) return;
       var rows = $$('tbody tr', t); if (!rows.length) return;
       var hr = t.querySelector('thead tr'); if (!hr) return;
+      var enW = !!(window.VM && window.VM.lang === 'en');
       var ths = $$('th', hr), notes = [];
       ths.forEach(function (th, i) {
         if (i === 0) return;
         var all = rows.every(function (r) { var c = r.children[i]; return c && c.classList.contains('wait'); });
         if (!all) return;
         var c0 = rows[0].children[i]; var day = c0.querySelector('b');
-        notes.push(th.textContent.trim() + (day ? ' công bố ' + day.textContent.trim() : ': chưa có số'));
+        notes.push(th.textContent.trim() + (day ? (enW ? ' around ' : ' công bố khoảng ') + day.textContent.trim() : (enW ? ': no data yet' : ': chưa có số')));
         th.classList.add('vmx-wait-hide'); rows.forEach(function (r) { r.children[i].classList.add('vmx-wait-hide'); });
       });
       t.__vmxq = 1;
       if (notes.length) {
         var n = D.createElement('p'); n.className = 'vmx-wnote'; n.setAttribute('data-noi18n', '');
-        n.textContent = 'Chưa có số: ' + notes.join(' · ') + '. Số sẽ hiện trong bảng khi công bố.';
+        n.textContent = enW ? 'Awaiting data: ' + notes.join(' · ') + '. Figures will appear in the table once released.' : 'Chưa có số: ' + notes.join(' · ') + '. Số sẽ hiện trong bảng khi công bố.';
         var w = t.closest('.vmx-tw') || t; w.parentNode.insertBefore(n, w.nextSibling);
       }
     });
