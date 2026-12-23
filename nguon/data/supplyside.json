@@ -469,8 +469,8 @@
   "vi": "Tài chính, ngân hàng",
   "en": "Finance, banking",
   "gva": "+9,45%",
-  "ind": "Tín dụng +16,69% so cùng kỳ",
-  "ind_en": "Credit +16.69% y/y",
+  "ind": "Tín dụng +16,69% so cùng kỳ (đến 30/9)",
+  "ind_en": "Credit +16.69% y/y (to 30 Sep)",
   "gap": "Tín dụng nhanh hơn",
   "gap_en": "Credit faster",
   "verdict": "Hiệu quả vốn giảm",
@@ -1592,8 +1592,8 @@
   "vi": "Tài chính, bất động sản",
   "en": "Finance, real estate",
   "kv": "dv",
-  "fact": "Tài chính, ngân hàng 9 tháng +9,45%; tín dụng +16,69%",
-  "fact_en": "Finance and banking 9M +9.45%; credit +16.69%"
+  "fact": "Tài chính, ngân hàng 9 tháng +9,45%; tín dụng +16,69% (đến 30/9)",
+  "fact_en": "Finance and banking 9M +9.45%; credit +16.69% (to 30 Sep)"
  },
  {
   "table": "mxcol",

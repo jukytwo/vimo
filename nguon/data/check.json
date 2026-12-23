@@ -87,7 +87,7 @@
   "group": "Sản xuất",
   "pair": "IIP, GDP và PMI",
   "verdict": "Ủng hộ một phần",
-  "evidence": "IIP tháng 11 +18,6% (tháng 10 +15,0%); PMI 52,1 (tháng 10: 52,3), còn trên 50 nhưng hạ tốc; đơn hàng xuất khẩu mới giảm tháng thứ tư"
+  "evidence": "IIP tháng 11 +18,6% (tháng 10 +15,6%, số đã điều chỉnh); PMI 52,1 (tháng 10: 52,3), còn trên 50 nhưng hạ tốc; đơn hàng xuất khẩu mới giảm tháng thứ tư"
  },
  {
   "table": "matrix",
@@ -171,7 +171,7 @@
   "group": "Tín dụng và tiền tệ",
   "pair": "Tín dụng và GDP danh nghĩa",
   "verdict": "Cảnh báo",
-  "evidence": "Tín dụng +16,69% so cùng kỳ và GDP danh nghĩa ước 14–15% (Tín dụng nhanh hơn GDP danh nghĩa)"
+  "evidence": "Tín dụng đến 30/9 +16,69% so cùng kỳ và GDP danh nghĩa ước 14–15% (Tín dụng nhanh hơn GDP danh nghĩa)"
  },
  {
   "table": "matrix",
@@ -289,7 +289,7 @@
   "table": "pmi_iip",
   "month": "T10",
   "pmi": 52.3,
-  "iip": 15.0
+  "iip": 15.6
  },
  {
   "table": "pmi_iip",

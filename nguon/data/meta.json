@@ -20,8 +20,8 @@
   "id": "next",
   "label": "Lần cập nhật tới",
   "value": null,
-  "text": "Số liệu tháng 12, quý IV và cả năm 2026 công bố khoảng ngày 06/01/2027",
-  "text_en": "December, Q4 and full-year 2026 data due around 06/01/2027"
+  "text": "Số liệu tháng 12, quý IV và cả năm 2026 dự kiến công bố ngày 03/01/2027",
+  "text_en": "December, Q4 and full-year 2026 data expected 03/01/2027"
  },
  {
   "table": "info",
@@ -44,16 +44,16 @@
   "id": "next_m",
   "label": "Số liệu tháng kế tiếp",
   "value": null,
-  "text": "Tháng 12/2026, công bố khoảng 06/01/2027",
-  "text_en": "December 2026, due around 06/01/2027"
+  "text": "Tháng 12/2026, dự kiến công bố 03/01/2027",
+  "text_en": "December 2026, expected 03/01/2027"
  },
  {
   "table": "info",
   "id": "next_q",
   "label": "Số liệu quý kế tiếp",
   "value": null,
-  "text": "Quý IV/2026, công bố khoảng 06/01/2027",
-  "text_en": "Q4/2026, due around 06/01/2027"
+  "text": "Quý IV/2026, dự kiến công bố 03/01/2027",
+  "text_en": "Q4/2026, expected 03/01/2027"
  },
  {
   "table": "info",
@@ -228,8 +228,8 @@
   "table": "brief",
   "id": "l1",
   "kind": "line",
-  "text": "Tăng trưởng dồn vào đầu tư và vốn vay: quý III đầu tư (I) góp 7,06 điểm, tín dụng tăng 16,69%, nhanh hơn GDP danh nghĩa ước khoảng 14–15%.",
-  "text_en": "Growth leans on investment and borrowing: in Q3 investment (I) added 7.06 points and credit grew 16.69%, faster than estimated nominal GDP of about 14–15%."
+  "text": "Tăng trưởng dồn vào đầu tư và vốn vay: quý III đầu tư (I) góp 7,06 điểm, tín dụng đến 30/9 tăng 16,69% so cùng kỳ, nhanh hơn GDP danh nghĩa ước khoảng 14–15%.",
+  "text_en": "Growth leans on investment and borrowing: in Q3 investment (I) added 7.06 points and credit to 30 September grew 16.69% year on year, faster than estimated nominal GDP of about 14–15%."
  },
  {
   "table": "brief",
@@ -256,8 +256,8 @@
   "table": "brief",
   "id": "y1",
   "kind": "you",
-  "text": "Ưu tiên ngành đi cùng đầu tư công, hạ tầng và xuất khẩu; thận trọng với ngành nhạy lãi suất. Số tháng 11 nghiêng về kịch bản Tích cực: IIP +18,6%, xuất khẩu 65,32 tỷ USD, giải ngân đầu tư công khoảng 84% kế hoạch sau 11 tháng; rủi ro còn lại là đơn hàng xuất khẩu mới giảm tháng thứ tư. Mốc kế tiếp: GDP quý IV và cả năm công bố khoảng 06/01/2027.",
-  "text_en": "Favour sectors tied to public investment, infrastructure and exports; be careful with rate-sensitive sectors. November data lean to the Positive case: IIP +18.6%, exports USD 65.32bn, public investment disbursement about 84% of plan after 11 months; the remaining risk is new export orders falling for a fourth month. Next checkpoint: Q4 and full-year GDP, due around 06/01/2027."
+  "text": "Ưu tiên ngành đi cùng đầu tư công, hạ tầng và xuất khẩu; thận trọng với ngành nhạy lãi suất. Số tháng 11 nghiêng về kịch bản Tích cực: IIP +18,6%, xuất khẩu 65,32 tỷ USD, giải ngân đầu tư công khoảng 84% kế hoạch sau 11 tháng; rủi ro còn lại là đơn hàng xuất khẩu mới giảm tháng thứ tư. Mốc kế tiếp: GDP quý IV và cả năm dự kiến công bố 03/01/2027.",
+  "text_en": "Favour sectors tied to public investment, infrastructure and exports; be careful with rate-sensitive sectors. November data lean to the Positive case: IIP +18.6%, exports USD 65.32bn, public investment disbursement about 84% of plan after 11 months; the remaining risk is new export orders falling for a fourth month. Next checkpoint: Q4 and full-year GDP, expected 03/01/2027."
  },
  {
   "table": "brief",
@@ -592,10 +592,10 @@
   "term": "Tín dụng",
   "match": "tín dụng|dư nợ",
   "def": "Tổng tiền ngân hàng đang cho vay. Tín dụng tăng nhanh hơn GDP danh nghĩa nghĩa là nền kinh tế cần nhiều vốn vay hơn cho mỗi đồng sản lượng.",
-  "example": "Dư nợ 20,75 triệu tỷ đồng tăng 16,69% trong một năm.",
+  "example": "Dư nợ 20,75 triệu tỷ đồng cuối tháng 9 tăng 16,69% trong một năm.",
   "term_en": "Credit",
   "def_en": "Total bank lending outstanding. Credit growing faster than nominal GDP means more borrowing per unit of output.",
-  "example_en": "Outstanding credit of 20.75 quadrillion dong grew 16.69% in a year.",
+  "example_en": "Outstanding credit of 20.75 quadrillion dong at end-September grew 16.69% in a year.",
   "match_en": "\\bcredit"
  },
  {
@@ -803,8 +803,8 @@
  {
   "table": "calendar",
   "id": "c06",
-  "date": "2027-01-06",
-  "date_end": "2027-01-06",
+  "date": "2027-01-03",
+  "date_end": "2027-01-03",
   "event": "GDP quý IV và cả năm 2026",
   "why": "Câu trả lời cho mục tiêu 10%: GDP theo chi tiêu và theo ba khu vực sản xuất; mọi đèn và nhận định cập nhật theo quý mới.",
   "lights": "q4,gap,nx",
@@ -901,7 +901,7 @@
   "ind": "GDP quý IV (so cùng kỳ)",
   "ind_en": "Q4 GDP (year on year)",
   "stars": 5,
-  "date": "2027-01-06",
+  "date": "2027-01-03",
   "period": "Quý IV/2026",
   "period_en": "Q4/2026",
   "prev": 9.95,
@@ -1139,7 +1139,7 @@
   "ind": "Công nghiệp và xây dựng quý IV (so cùng kỳ)",
   "ind_en": "Industry and construction, Q4 (y/y)",
   "stars": "5",
-  "date": "2027-01-06",
+  "date": "2027-01-03",
   "period": "Quý IV/2026",
   "period_en": "Q4/2026",
   "prev": "12.5",
@@ -1173,7 +1173,7 @@
   "ind": "Dịch vụ quý IV (so cùng kỳ)",
   "ind_en": "Services, Q4 (y/y)",
   "stars": "5",
-  "date": "2027-01-06",
+  "date": "2027-01-03",
   "period": "Quý IV/2026",
   "period_en": "Q4/2026",
   "prev": "9.54",
@@ -1207,7 +1207,7 @@
   "ind": "Nông, lâm, thủy sản quý IV (so cùng kỳ)",
   "ind_en": "Agriculture, forestry, fishery, Q4 (y/y)",
   "stars": "3",
-  "date": "2027-01-06",
+  "date": "2027-01-03",
   "period": "Quý IV/2026",
   "period_en": "Q4/2026",
   "prev": "4.21",
@@ -1241,7 +1241,7 @@
   "ind": "Tồn kho chế biến (so cùng kỳ)",
   "ind_en": "Manufacturing inventories (y/y)",
   "stars": 4,
-  "date": "2027-01-06",
+  "date": "2027-01-03",
   "period": "Cuối tháng 12/2026",
   "period_en": "End-December 2026",
   "prev": 11.9,
@@ -2155,8 +2155,8 @@
   "table": "concl",
   "id": "kl_p5",
   "page": "p5",
-  "text": "Tín dụng tăng 16,69%, nhanh hơn GDP danh nghĩa; phần chảy vào đất và dự án bất động sản chưa tạo thêm sản lượng, trong khi nợ xấu bất động sản tăng nhanh hơn dư nợ. Đây là rủi ro lớn nhất cần theo dõi.",
-  "text_en": "Credit grew 16.69%, faster than nominal GDP; the part flowing into land and property projects adds no output yet, while property bad debt grows faster than property loans. This is the biggest risk to watch."
+  "text": "Tín dụng đến 30/9 tăng 16,69% so cùng kỳ, nhanh hơn GDP danh nghĩa; phần chảy vào đất và dự án bất động sản chưa tạo thêm sản lượng, trong khi nợ xấu bất động sản tăng nhanh hơn dư nợ. Đây là rủi ro lớn nhất cần theo dõi.",
+  "text_en": "Credit to 30 September grew 16.69% year on year, faster than nominal GDP; the part flowing into land and property projects adds no output yet, while property bad debt grows faster than property loans. This is the biggest risk to watch."
  },
  {
   "table": "concl",
@@ -2169,8 +2169,8 @@
   "table": "concl",
   "id": "kl_p7",
   "page": "p7",
-  "text": "Kịch bản cơ sở (xác suất 55%): quý IV 11–11,5%, cả năm 9,6–9,7%. Kế hoạch cả năm 10% tương ứng quý IV khoảng 12,5%; trần sức làm ra theo tính toán của TVN khoảng 12,3%.\nSau hai tháng đầu quý IV, cả bốn chỉ số theo dõi đều nằm ở phía Tích cực.\nIIP tháng 10 và 11 tăng 15,0% và 18,6%, cao hơn dải Tích cực 13–14%.\nPMI bình quân hai tháng 52,2, trong dải Tích cực 52–53.\nBán lẻ thực khoảng 9,6% và 13,6% (TVN tính), cao hơn mức Tích cực 8%.\nCPI hạ còn 3,14% trong tháng 11 nhờ xăng dầu, thấp hơn cả dải Tích cực 4,5–4,8% cho tháng 12.\nTVN giữ xác suất đến khi có GDP quý IV (khoảng 06/01/2027), vì sản lượng công nghiệp tăng nhanh chưa chắc chuyển hết thành giá trị tăng thêm khi linh kiện nhập khẩu tăng mạnh.\nRủi ro còn lại là đơn hàng xuất khẩu mới và việc làm trong PMI cùng giảm tháng thứ tư.",
-  "text_en": "Base case (55% probability): Q4 11–11.5%, full year 9.6–9.7%. The 10% full-year plan corresponds to Q4 near 12.5%; TVN's estimate of the production ceiling is about 12.3%.\nAfter the first two months of Q4, all four tracking indicators sit on the Positive side.\nIIP rose 15.0% in October and 18.6% in November, above the Positive band of 13–14%.\nThe two-month PMI average is 52.2, inside the Positive band of 52–53.\nReal retail sales grew about 9.6% and 13.6% (TVN estimate), above the Positive level of 8%.\nCPI eased to 3.14% in November on cheaper fuel, below even the Positive band of 4.5–4.8% for December.\nTVN keeps the probabilities until Q4 GDP is out (around 06/01/2027), because fast industrial output may not fully turn into value added while imported components grow strongly.\nThe remaining risk: new export orders and PMI employment have both fallen for a fourth month."
+  "text": "Kịch bản cơ sở (xác suất 55%): quý IV 11–11,5%, cả năm 9,6–9,7%. Kế hoạch cả năm 10% tương ứng quý IV khoảng 12,5%; trần sức làm ra theo tính toán của TVN khoảng 12,3%.\nSau hai tháng đầu quý IV, cả bốn chỉ số theo dõi đều nằm ở phía Tích cực.\nIIP tháng 10 và 11 tăng 15,6% và 18,6%, cao hơn dải Tích cực 13–14%.\nPMI bình quân hai tháng 52,2, trong dải Tích cực 52–53.\nBán lẻ thực khoảng 9,6% và 13,6% (TVN tính), cao hơn mức Tích cực 8%.\nCPI hạ còn 3,14% trong tháng 11 nhờ xăng dầu, thấp hơn cả dải Tích cực 4,5–4,8% cho tháng 12.\nTVN giữ xác suất đến khi có GDP quý IV (dự kiến 03/01/2027), vì sản lượng công nghiệp tăng nhanh chưa chắc chuyển hết thành giá trị tăng thêm khi linh kiện nhập khẩu tăng mạnh.\nRủi ro còn lại là đơn hàng xuất khẩu mới và việc làm trong PMI cùng giảm tháng thứ tư.",
+  "text_en": "Base case (55% probability): Q4 11–11.5%, full year 9.6–9.7%. The 10% full-year plan corresponds to Q4 near 12.5%; TVN's estimate of the production ceiling is about 12.3%.\nAfter the first two months of Q4, all four tracking indicators sit on the Positive side.\nIIP rose 15.6% in October and 18.6% in November, above the Positive band of 13–14%.\nThe two-month PMI average is 52.2, inside the Positive band of 52–53.\nReal retail sales grew about 9.6% and 13.6% (TVN estimate), above the Positive level of 8%.\nCPI eased to 3.14% in November on cheaper fuel, below even the Positive band of 4.5–4.8% for December.\nTVN keeps the probabilities until Q4 GDP is out (expected 03/01/2027), because fast industrial output may not fully turn into value added while imported components grow strongly.\nThe remaining risk: new export orders and PMI employment have both fallen for a fourth month."
  },
  {
   "table": "concl",
@@ -2871,7 +2871,7 @@
   "date": "2026-12-03",
   "period": "Tháng 11/2026",
   "period_en": "Nov 2026",
-  "prev": 15.0,
+  "prev": 15.6,
   "actual": 18.6,
   "unit": "%",
   "dir": 1,
@@ -2887,15 +2887,15 @@
    15.4,
    13.5,
    14.2,
-   15.0,
+   15.6,
    18.6
   ],
   "extra": "+3,6% so tháng trước; 11 tháng +13,0%; chế biến, chế tạo +19,3%",
   "extra_en": "+3.6% m/m; 11 months +13.0%; manufacturing +19.3%",
   "nghia": "Mức tăng sản lượng công nghiệp so cùng kỳ.",
   "nghia_en": "Industrial output growth versus a year earlier.",
-  "visao": "IIP tăng 18,6% so cùng kỳ, nhanh hơn 15,0% của tháng 10 và vượt xa giả định 10–12% cho quý IV của kịch bản cơ sở; chế biến, chế tạo +19,3%, điện +19,8%. 11 tháng IIP tăng 13,0%, cao nhất cùng kỳ 2019–2026. Nguồn: Cục Thống kê, công bố 03/12/2026.",
-  "visao_en": "IIP rose 18.6% y/y, faster than 15.0% in October and well above the 10–12% Q4 assumption of the base case; manufacturing +19.3%, power +19.8%. Over 11 months IIP is up 13.0%, the highest for the period in 2019–2026. Source: Statistics Office, released 3 Dec 2026.",
+  "visao": "IIP tăng 18,6% so cùng kỳ, nhanh hơn 15,6% của tháng 10 (đã điều chỉnh, công bố lần đầu 15,0%) và vượt xa giả định 10–12% cho quý IV của kịch bản cơ sở; chế biến, chế tạo +19,3%, điện +19,8%. 11 tháng IIP tăng 13,0%, cao nhất cùng kỳ 2019–2026. Nguồn: Cục Thống kê, công bố 03/12/2026.",
+  "visao_en": "IIP rose 18.6% y/y, faster than October's 15.6% (revised from 15.0%) and well above the 10–12% Q4 assumption of the base case; manufacturing +19.3%, power +19.8%. Over 11 months IIP is up 13.0%, the highest for the period in 2019–2026. Source: Statistics Office, released 3 Dec 2026.",
   "ah": "Phía sản xuất quý IV chạy nhanh, đỡ mục tiêu GDP quý IV.",
   "ah_en": "Q4 production is running fast, supporting the Q4 GDP goal.",
   "page": "p4",
@@ -3113,8 +3113,8 @@
   "kind": "data",
   "page": "p1",
   "target": "x-month",
-  "text": "Số liệu tháng 10 (Cục Thống kê, 06/11): CPI 5,09% (so tháng 9 +0,20%, cơ bản 4,04%); IIP +15,0%; xuất khẩu 64,67 tỷ USD (+51,4%), xuất siêu 7,31 tỷ USD, 10 tháng nhập siêu 12,07 tỷ USD; bán lẻ +14,7%; FDI giải ngân 10 tháng 24,08 tỷ USD (+13,1%). Chưa chạm điều kiện nâng kịch bản Tiêu cực",
-  "text_en": "October data (Statistics Office, 06/11): CPI 5.09% (+0.20% m/m, core 4.04%); IIP +15.0%; exports USD 64.67bn (+51.4%), surplus USD 7.31bn, 10-month deficit USD 12.07bn; retail +14.7%; FDI disbursed in 10 months USD 24.08bn (+13.1%). No trigger for a higher Negative weight"
+  "text": "Số liệu tháng 10 (Cục Thống kê, 03/11): CPI 5,09% (so tháng 9 +0,20%, cơ bản 4,04%); IIP +15,0%; xuất khẩu 64,67 tỷ USD (+51,4%), xuất siêu 7,31 tỷ USD, 10 tháng nhập siêu 12,07 tỷ USD; bán lẻ +14,7%; FDI giải ngân 10 tháng 24,08 tỷ USD (+13,1%). Chưa chạm điều kiện nâng kịch bản Tiêu cực",
+  "text_en": "October data (Statistics Office, 03/11): CPI 5.09% (+0.20% m/m, core 4.04%); IIP +15.0%; exports USD 64.67bn (+51.4%), surplus USD 7.31bn, 10-month deficit USD 12.07bn; retail +14.7%; FDI disbursed in 10 months USD 24.08bn (+13.1%). No trigger for a higher Negative weight"
  },
  {
   "table": "changes",
@@ -3176,7 +3176,7 @@
   "ind": "CPI (so cùng kỳ)",
   "ind_en": "CPI (year on year)",
   "stars": 5,
-  "date": "2027-01-06",
+  "date": "2027-01-03",
   "period": "Tháng 12/2026",
   "period_en": "Dec 2026",
   "prev": 3.14,
@@ -3210,7 +3210,7 @@
   "ind": "Sản xuất công nghiệp IIP (so cùng kỳ)",
   "ind_en": "Industrial production IIP (year on year)",
   "stars": 4,
-  "date": "2027-01-06",
+  "date": "2027-01-03",
   "period": "Tháng 12/2026",
   "period_en": "Dec 2026",
   "prev": 18.6,
@@ -3244,7 +3244,7 @@
   "ind": "Xuất khẩu hàng hóa (tháng)",
   "ind_en": "Goods exports (month)",
   "stars": 4,
-  "date": "2027-01-06",
+  "date": "2027-01-03",
   "period": "Tháng 12/2026",
   "period_en": "Dec 2026",
   "prev": 65.32,
@@ -3278,7 +3278,7 @@
   "ind": "Bán lẻ hàng hóa và dịch vụ (so cùng kỳ)",
   "ind_en": "Retail sales and services (year on year)",
   "stars": 3,
-  "date": "2027-01-06",
+  "date": "2027-01-03",
   "period": "Tháng 12/2026",
   "period_en": "Dec 2026",
   "prev": 16.7,
