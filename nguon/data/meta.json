@@ -3822,13 +3822,13 @@
    "Muốn CPI bình quân quý IV đạt 5,1%, riêng tháng 12 phải lên khoảng 7,1%, trong khi tháng 11 chỉ 3,14%.",
    "Nếu tháng 12 ở mức 3–4%, CPI quý IV khoảng 3,7–4,1% và cả năm khoảng 4,3–4,4% (TVN tính)."
   ],
-  "lam": "Khi thử kịch bản, hãy kéo ô CPI bình quân quý IV về vùng 3,7–4,1% trước rồi mới đọc kết luận.",
+  "lam": "Trước khi thử kịch bản, kéo giá dầu Brent về 88 USD và giá lương thực, thực phẩm về 1%: CPI quý IV ra khoảng 3,7%, sát thực tế. Đừng kéo thẳng ô CPI, vì công cụ sẽ tự nâng lãi suất để ép giá xuống.",
   "kl_en": "The preset base case dates from 4 October; its CPI figure is now above what has happened.",
   "y_en": [
    "For Q4 average CPI to reach 5.1%, December alone would need about 7.1%, against 3.14% in November.",
    "If December comes in at 3–4%, Q4 CPI is about 3.7–4.1% and the full year about 4.3–4.4% (TVN calculation)."
   ],
-  "lam_en": "Before testing a scenario, drag the Q4 average CPI tile to 3.7–4.1%, then read the conclusion."
+  "lam_en": "Before testing a scenario, set Brent to USD 88 and food price growth to 1%: Q4 CPI comes out at about 3.7%, close to what has happened. Do not drag the CPI tile itself, because the tool would raise lending rates to push prices down."
  },
  {
   "table": "capnhat",
