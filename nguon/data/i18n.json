@@ -592,8 +592,8 @@
   "en": "Policy (policy rate)"
  },
  {
-  "vi": "Chính sách trông như nới lỏng, nhưng lãi suất thực của người gửi và người vay đều dương, tức tiền vẫn đắt so với lạm phát.",
-  "en": "Policy looks accommodative, but real rates for both savers and borrowers are positive, so money is still expensive relative to inflation."
+  "vi": "Lãi suất điều hành chỉ ngang lạm phát bình quân 9 tháng, nhưng lãi suất thực của người gửi và người vay đều dương, tức tiền vẫn đắt so với lạm phát.",
+  "en": "The policy rate only matches nine-month average inflation, but real rates for both savers and borrowers are positive, so money is still expensive relative to inflation."
  },
  {
   "vi": "Chưa có kịch bản nào được lưu.",
@@ -4060,12 +4060,12 @@
   "en": "Month #: about #% [TVN]; month #: #%"
  },
  {
-  "vi": "#/#: # điểm (quý III: -#%)",
-  "en": "#/#: # pts (Q3: -#%)"
+  "vi": "#/#: # điểm (quý III: #%)",
+  "en": "#/#: # pts (Q3: #%)"
  },
  {
-  "vi": "#/#: -#% (Vietcombank bán ra)",
-  "en": "#/#: -#% (Vietcombank selling rate)"
+  "vi": "#/#: #% (Vietcombank bán ra)",
+  "en": "#/#: #% (Vietcombank selling rate)"
  },
  {
   "vi": "Lợi thế khi giá dầu cao; Brent đã giảm #% trong # phiên đến #/#",

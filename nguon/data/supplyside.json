@@ -395,8 +395,8 @@
   "ind_en": "September PMI 51.9, export orders falling",
   "gap": "Khảo sát yếu hơn",
   "gap_en": "Survey weaker",
-  "verdict": "Chưa xảy ra: IIP tháng 11 +18,6%",
-  "verdict_en": "Has not happened: November IIP +18.6%",
+  "verdict": "Lo quý IV chậm lại chưa xảy ra: IIP tháng 11 +18,6%",
+  "verdict_en": "Feared Q4 slowdown has not come: November IIP +18.6%",
   "tone": "n"
  },
  {
@@ -509,12 +509,12 @@
   "vi": [
    "Phần lớn các dòng trong bảng này xác nhận tốc độ tăng của ngành: con số 9,95% có nền hiện vật thật ở nhà máy, công trường, kho bãi và chuồng trại.",
    "Hai cặp cần đọc thận trọng là lưu trú, ăn uống và tài chính: doanh thu và tín dụng tăng nhanh hơn nhiều so với giá trị tăng thêm, nghĩa là một phần mức tăng là giá và đòn bẩy.",
-   "PMI 51,9 thấp hơn nhịp IIP không phải mâu thuẫn: khảo sát đo đơn hàng mới và tâm lý tháng 9, còn sản lượng quý III chạy trên đơn hàng cũ; độ vênh này báo trước nhịp chậm lại của quý IV."
+   "PMI 51,9 thấp hơn nhịp IIP không phải mâu thuẫn: khảo sát đo đơn hàng mới và tâm lý tháng 9, còn sản lượng quý III chạy trên đơn hàng cũ; độ vênh này từng gợi ý quý IV chậm lại, nhưng số tháng 10 và 11 chưa cho thấy điều đó."
   ],
   "en": [
    "Most pairs confirm each industry's growth: the 9.95% rests on physical activity in factories, building sites, warehouses and farms.",
    "Two pairs need a careful read, hotels and restaurants and finance: revenue and credit rose much faster than value added, so part of the gain is prices and leverage.",
-   "A PMI of 51.9 below the pace of factory output is not a contradiction: the survey measures new orders and sentiment in September, while Q3 output ran on older orders; the gap signals a slower Q4."
+   "A PMI of 51.9 below the pace of factory output is not a contradiction: the survey measures new orders and sentiment in September, while Q3 output ran on older orders; the gap once hinted at a slower Q4, but October and November data have not shown it."
   ],
   "kl": "Con số 9,95% có nền hiện vật và đáng tin; chỉ cần trừ hao ở lưu trú, ăn uống và tài chính.",
   "kl_en": "The 9.95% is backed by physical activity and is credible; only hotels, restaurants and finance need a discount."
@@ -1507,10 +1507,10 @@
   "table": "nd",
   "id": "y27",
   "vi": [
-   "GDP 2027 nhiều khả năng về vùng 7–8%, kịch bản cơ sở khoảng 7,6% (ADB cũng dự báo khoảng 7,6%): đây là bình thường hóa sau một năm chạy vượt sức, không phải suy giảm; biến số quyết định vẫn là chu kỳ điện tử toàn cầu."
+   "GDP 2027 nhiều khả năng về vùng 7–8%, kịch bản cơ sở khoảng 7,6% (thận trọng hơn ADB 8,2% và World Bank 8,6%, gần IMF 7,5%): đây là bình thường hóa sau một năm chạy vượt sức, không phải suy giảm; biến số quyết định vẫn là chu kỳ điện tử toàn cầu."
   ],
   "en": [
-   "2027 GDP is likely to settle in the 7–8% range, base case about 7.6% (ADB also forecasts about 7.6%): a normalisation after a year running above capacity, not a downturn; the global electronics cycle remains the deciding variable."
+   "2027 GDP is likely to settle in the 7–8% range, base case about 7.6% (more cautious than ADB at 8.2% and the World Bank at 8.6%, close to the IMF at 7.5%): a normalisation after a year running above capacity, not a downturn; the global electronics cycle remains the deciding variable."
   ],
   "kl": "GDP 2027 khoảng 7,6% trong kịch bản cơ sở: bình thường hóa, không phải suy giảm; biến số quyết định là chu kỳ điện tử.",
   "kl_en": "2027 GDP about 7.6% in the base case: normalisation, not a slump; the deciding variable is the electronics cycle."

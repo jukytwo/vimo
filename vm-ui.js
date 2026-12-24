@@ -559,7 +559,7 @@
       if (b.dataset.k === k) return;
       b.dataset.k = k; b.replaceChildren();
       var h = el('p', 'h', en ? 'Where things stand' : 'Kết luận lúc này');
-      h.appendChild(el('i', '', (en ? 'data to ' : 'số liệu đến ') + r.ngay)); b.appendChild(h);
+      h.appendChild(el('i', '', (en ? 'data to ' + (r.ngay_en || r.ngay) : 'số liệu đến ' + r.ngay))); b.appendChild(h);
       b.appendChild(el('p', 'kl', en ? r.kl_en : r.kl));
       var u = el('ul'); (en ? r.y_en : r.y).forEach(function (x) { u.appendChild(el('li', '', x)); }); b.appendChild(u);
       var l = el('p', 'lam'); l.appendChild(el('b', '', en ? 'What to do: ' : 'Anh/Chị làm gì: '));
@@ -567,7 +567,14 @@
     });
     return true;
   }
-  var n = 0, t = setInterval(function () { if (dat() && ++n > 20) clearInterval(t); }, 500); dat();
+  /* có phần (Phía sản xuất) chỉ dựng nội dung khi người đọc mở tới, nên giữ nhịp kiểm; dat() không vẽ lại khi khối đã đúng chỗ */
+  setInterval(function () { if (!D.hidden) dat(); }, 700); dat();
+  /* mở bằng link #p7 thì trình duyệt cuộn theo neo trước khi nội dung dựng xong, nên đưa về đầu phần cho tới khi người đọc chạm vào trang */
+  if (/^#p\d+$/.test(location.hash)) {
+    var cham = false, ev = ['wheel', 'touchstart', 'keydown', 'mousedown'];
+    ev.forEach(function (e) { W.addEventListener(e, function () { cham = true; }, { passive: true, once: true }); });
+    [300, 900, 1800, 3000, 4500].forEach(function (ms) { setTimeout(function () { if (!cham) W.scrollTo(0, 0); }, ms); });
+  }
   var sl = W.VM && W.VM.setLang;
   if (typeof sl === 'function') W.VM.setLang = function () { var r = sl.apply(this, arguments); setTimeout(dat, 50); return r; };
 })();
