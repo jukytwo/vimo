@@ -25,12 +25,13 @@
   "table": "sectors",
   "group": "Ưu tiên",
   "sector": "Lọc hóa dầu",
-  "why": "Hưởng lợi khi giá dầu cao",
+  "why": "Lợi thế khi giá dầu cao; Brent đã giảm 8,4% trong 20 phiên đến 24/12",
   "c": 1,
   "g": 0,
   "i": 0,
   "nx": 0,
-  "px": 2
+  "px": 2,
+  "why_en": "Benefits from high oil prices; Brent has fallen 8.4% in the 20 sessions to 24 December"
  },
  {
   "table": "sectors",

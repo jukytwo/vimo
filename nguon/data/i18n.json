@@ -4058,5 +4058,17 @@
  {
   "vi": "Tháng #: khoảng #% [TVN]; tháng #: #%",
   "en": "Month #: about #% [TVN]; month #: #%"
+ },
+ {
+  "vi": "#/#: # điểm (quý III: -#%)",
+  "en": "#/#: # pts (Q3: -#%)"
+ },
+ {
+  "vi": "#/#: -#% (Vietcombank bán ra)",
+  "en": "#/#: -#% (Vietcombank selling rate)"
+ },
+ {
+  "vi": "Lợi thế khi giá dầu cao; Brent đã giảm #% trong # phiên đến #/#",
+  "en": "Benefits from high oil prices; Brent has fallen #% in # sessions to #/#"
  }
 ]

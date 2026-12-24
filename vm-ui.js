@@ -524,3 +524,50 @@
   }
   var n = 0, t = setInterval(function () { if (dat() && ++n > 20) clearInterval(t); }, 500);
 })();
+/* Gói 11 (24/12/2026): khối "Kết luận lúc này" ở đầu mỗi phần, đọc bảng meta/capnhat (nguon/data/meta.json).
+   Ba dòng: kết luận, vì sao, anh chị làm gì; ghi rõ ngày số liệu. Tháng sau chỉ sửa dữ liệu, không sửa tệp này. */
+(function () {
+  if (window.__vmUi1224) return; window.__vmUi1224 = 1;
+  var D = document, W = window;
+  var css = D.createElement('style'); css.id = 'vmx-css-1224';
+  css.textContent = [
+    '.vmx-cn{display:block;margin:12px 0 16px;padding:14px 16px;border-radius:14px;background:var(--color-panel,#fff);border:1px solid var(--color-border-line,#dfe5ef);color:var(--color-fg,#13213b)}',
+    '.vmx-cn .h{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;font-size:12.5px;font-weight:700;color:var(--color-fg-muted,#5b6577);margin:0 0 6px}',
+    '.vmx-cn .h i{font-style:normal;font-weight:500}',
+    '.vmx-cn .kl{font-size:18px;line-height:1.45;font-weight:700;margin:0 0 8px;text-wrap:pretty}',
+    '.vmx-cn ul{margin:0 0 10px;padding:0 0 0 18px;list-style:disc}',
+    '.vmx-cn li{font-size:15px;line-height:1.55;margin:3px 0}',
+    '.vmx-cn .lam{font-size:15px;line-height:1.55;margin:0;padding-top:10px;border-top:1px solid var(--color-border-line,#dfe5ef)}',
+    '.vmx-cn .lam b{font-weight:700}',
+    '@media(max-width:760px){.vmx-cn{padding:12px 14px}.vmx-cn .kl{font-size:17px}}'
+  ].join('\n');
+  (D.head || D.documentElement).appendChild(css);
+  function el(t, c, s) { var e = D.createElement(t); if (c) e.className = c; if (s != null) e.textContent = s; return e; }
+  function dat() {
+    var d; try { d = (W.dash.data('meta').data || []).filter(function (r) { return r.table === 'capnhat'; }); } catch (e) { return false; }
+    if (!d.length) return false;
+    var en = !!(W.VM && W.VM.lang === 'en');
+    d.forEach(function (r) {
+      var p = D.getElementById(r.page); if (!p) return;
+      var chap = p.querySelector('.vm-chap'); if (!chap) return;
+      var b = D.getElementById('vmx-cn-' + r.page), k = en ? 'en' : 'vi';
+      if (!b) { b = el('section', 'vmx-cn'); b.id = 'vmx-cn-' + r.page; b.setAttribute('data-noi18n', ''); }
+      /* Tổng quan: ngay dưới tên trang, trước ô Đọc nhanh; phần khác: ngay dưới câu dẫn, trước nút nghe và xem clip */
+      var moc = (r.page === 'p1' && D.querySelector('.vm-title')) || chap.querySelector('.vm-lede') || chap.querySelector('.vm-h');
+      if (!moc) { if (chap.firstElementChild !== b) chap.prepend(b); }
+      else if (moc.nextElementSibling !== b) moc.after(b);
+      if (b.dataset.k === k) return;
+      b.dataset.k = k; b.replaceChildren();
+      var h = el('p', 'h', en ? 'Where things stand' : 'Kết luận lúc này');
+      h.appendChild(el('i', '', (en ? 'data to ' : 'số liệu đến ') + r.ngay)); b.appendChild(h);
+      b.appendChild(el('p', 'kl', en ? r.kl_en : r.kl));
+      var u = el('ul'); (en ? r.y_en : r.y).forEach(function (x) { u.appendChild(el('li', '', x)); }); b.appendChild(u);
+      var l = el('p', 'lam'); l.appendChild(el('b', '', en ? 'What to do: ' : 'Anh/Chị làm gì: '));
+      l.appendChild(D.createTextNode(en ? r.lam_en : r.lam)); b.appendChild(l);
+    });
+    return true;
+  }
+  var n = 0, t = setInterval(function () { if (dat() && ++n > 20) clearInterval(t); }, 500); dat();
+  var sl = W.VM && W.VM.setLang;
+  if (typeof sl === 'function') W.VM.setLang = function () { var r = sl.apply(this, arguments); setTimeout(dat, 50); return r; };
+})();

@@ -1333,8 +1333,8 @@
   "table": "invest",
   "id": "i_p1",
   "page": "p1",
-  "text": "Tăng trưởng cao nhưng chất lượng chưa đều: ưu tiên ngành đi cùng I (đầu tư công, hạ tầng, khu công nghiệp có khách thuê thật), thận trọng với ngành sống nhờ sức mua của số đông và nhạy lãi suất.",
-  "text_en": "Growth is fast but uneven in quality: favour sectors tied to I (public investment, infrastructure, industrial parks with real tenants); be careful with sectors relying on mass consumer demand or sensitive to rates."
+  "text": "Tăng trưởng cao nhưng chất lượng chưa đều: ưu tiên ngành đi cùng I (đầu tư công, hạ tầng), thận trọng với ngành sống nhờ sức mua của số đông và nhạy lãi suất.",
+  "text_en": "Growth is fast but uneven in quality: favour sectors tied to I (public investment, infrastructure); be careful with sectors relying on mass-market demand and those sensitive to interest rates."
  },
  {
   "table": "invest",
@@ -1347,8 +1347,8 @@
   "table": "invest",
   "id": "i_p2",
   "page": "p2",
-  "text": "Khi I gánh phần lớn tăng trưởng, doanh nghiệp thép, xi măng, xây dựng hạ tầng hưởng trước; khi NX còn âm vì nhập linh kiện, doanh nghiệp nội địa trong chuỗi FDI hưởng ít hơn con số xuất khẩu.",
-  "text_en": "When I carries growth, steel, cement and infrastructure builders benefit first; with NX negative on imported parts, domestic firms in FDI chains gain less than export headlines suggest."
+  "text": "Quý III, I tăng nhanh nhất và góp 7,06 điểm, ngang phần của tiêu dùng: doanh nghiệp thép, xi măng, xây dựng hạ tầng hưởng trước; khi NX còn âm vì nhập linh kiện, doanh nghiệp nội địa trong chuỗi FDI hưởng ít hơn con số xuất khẩu.",
+  "text_en": "In Q3, I grew fastest and added 7.06 points, about as much as consumption: steel, cement and infrastructure builders benefit first; with NX negative on imported parts, domestic firms in FDI chains gain less than export headlines suggest."
  },
  {
   "table": "invest",
@@ -1375,15 +1375,15 @@
   "table": "invest",
   "id": "i_p6",
   "page": "p6",
-  "text": "Lãi vay thực dương cao và tỷ giá sát trần: cổ phiếu nhiều nợ vay, nhiều nợ USD chịu sức ép trước tiên.",
-  "text_en": "High positive real rates and the dong near its band edge: highly leveraged firms and those with USD debt feel it first."
+  "text": "Tiền vẫn đắt so với lạm phát nhưng áp lực tỷ giá đã dịu: cổ phiếu nhiều nợ vay chỉ đáng nâng kỳ vọng khi lãi cho vay giảm thật, chưa phải khi lãi suất liên ngân hàng giảm.",
+  "text_en": "Money is still expensive relative to inflation, but currency pressure has eased: raise expectations for highly leveraged stocks only when lending rates actually fall, not when interbank rates do."
  },
  {
   "table": "invest",
   "id": "i_p7",
   "page": "p7",
-  "text": "Bám kịch bản cơ sở khi phân bổ, nhưng đặt trước mức cắt giảm nếu kịch bản tiêu cực xảy ra; các mốc trong lịch công bố là lúc kiểm tra lại.",
-  "text_en": "Allocate on the base case, but set reduction levels in advance for the negative case; the release calendar dates are the checkpoints."
+  "text": "Kịch bản GDP và kịch bản VN-Index đang đi ngược nhau: số sản xuất nghiêng về Tích cực, còn VN-Index 1.571,11 điểm (24/12) nằm trong vùng Tiêu cực 1.550–1.680. Không lấy kịch bản GDP để định tỷ trọng cổ phiếu; tỷ trọng theo bộ mốc của bản tin TVN Insight.",
+  "text_en": "The GDP and VN-Index scenarios are moving apart: output data lean Positive while VN-Index at 1,571.11 (24 Dec) sits in the Negative range of 1,550–1,680. Do not size equity positions on the GDP scenario; follow the levels in the TVN Insight newsletter."
  },
  {
   "table": "invest",
@@ -2141,8 +2141,8 @@
   "table": "concl",
   "id": "kl_p3",
   "page": "p3",
-  "text": "Con số 9,95% đáng tin: điện, thuế, sản lượng và hàng hóa vận chuyển cùng xác nhận. Điều cần trừ hao là chất lượng: PMI hạ tốc và tồn kho cao báo trước quý IV chậm lại.",
-  "text_en": "The 9.95% is credible: power, taxes, output and freight all confirm it. What needs discounting is quality: a slowing PMI and high inventories point to a softer Q4."
+  "text": "Con số 9,95% đáng tin: điện, thuế, sản lượng và hàng hóa vận chuyển cùng xác nhận. Nỗi lo quý IV chậm lại, nêu từ PMI tháng 9, đến nay chưa xảy ra: sản xuất công nghiệp tháng 10 và 11 tăng khoảng 15,6% và 18,6%. Điều còn phải trừ hao là đơn hàng xuất khẩu mới, đã giảm tháng thứ tư.",
+  "text_en": "The 9.95% is credible: power, taxes, output and freight all confirm it. The softer Q4 that the September PMI pointed to has not happened so far: industrial output rose about 15.6% in October and 18.6% in November. What still needs discounting is new export orders, down for a fourth month."
  },
  {
   "table": "concl",
@@ -2162,22 +2162,22 @@
   "table": "concl",
   "id": "kl_p6",
   "page": "p6",
-  "text": "Chính sách tiền tệ khó nới thêm trong quý IV: lạm phát tháng 9 trên 5%, lãi vay thực dương cao và tỷ giá chịu áp lực từ Fed; đòn bẩy còn lại chủ yếu là giải ngân đầu tư công.",
-  "text_en": "Monetary policy has little room to ease in Q4: September inflation is above 5%, real lending rates are high and the exchange rate faces pressure from the Fed; the main lever left is public investment disbursement."
+  "text": "Áp lực đã dịu so với tháng 9 nhưng chưa đủ để hạ lãi suất điều hành: CPI tháng 11 còn 3,14%, giá USD bán ra của Vietcombank 26.150 đồng, thấp hơn trần khoảng 3,1% (24/12). Ngân hàng Nhà nước giữ lãi suất điều hành 4,5% suốt năm 2026, còn Fed vẫn là rủi ro bên ngoài lớn nhất.",
+  "text_en": "Pressure has eased since September, but not enough to cut the policy rate: November CPI is down to 3.14% and Vietcombank sells USD at 26,150 dong, about 3.1% below the band ceiling (24 Dec). The State Bank has held the policy rate at 4.5% through 2026, and the Fed remains the largest external risk."
  },
  {
   "table": "concl",
   "id": "kl_p7",
   "page": "p7",
-  "text": "Kịch bản cơ sở (xác suất 55%): quý IV 11–11,5%, cả năm 9,6–9,7%. Kế hoạch cả năm 10% tương ứng quý IV khoảng 12,5%; trần sức làm ra theo tính toán của TVN khoảng 12,3%.\nSau hai tháng đầu quý IV, cả bốn chỉ số theo dõi đều nằm ở phía Tích cực.\nIIP tháng 10 và 11 tăng khoảng 15,6% (TVN tính từ chỉ số công bố lại) và 18,6%, cao hơn dải Tích cực 13–14%.\nPMI bình quân hai tháng 52,2, trong dải Tích cực 52–53.\nBán lẻ thực khoảng 9,6% và 13,6% (TVN tính), cao hơn mức Tích cực 8%.\nCPI hạ còn 3,14% trong tháng 11 nhờ xăng dầu, thấp hơn cả dải Tích cực 4,5–4,8% cho tháng 12.\nTVN giữ xác suất đến khi có GDP quý IV (dự kiến 03/01/2027), vì sản lượng công nghiệp tăng nhanh chưa chắc chuyển hết thành giá trị tăng thêm khi linh kiện nhập khẩu tăng mạnh.\nRủi ro còn lại là đơn hàng xuất khẩu mới và việc làm trong PMI cùng giảm tháng thứ tư.",
-  "text_en": "Base case (55% probability): Q4 11–11.5%, full year 9.6–9.7%. The 10% full-year plan corresponds to Q4 near 12.5%; TVN's estimate of the production ceiling is about 12.3%.\nAfter the first two months of Q4, all four tracking indicators sit on the Positive side.\nIIP rose about 15.6% in October (TVN estimate from the restated index) and 18.6% in November, above the Positive band of 13–14%.\nThe two-month PMI average is 52.2, inside the Positive band of 52–53.\nReal retail sales grew about 9.6% and 13.6% (TVN estimate), above the Positive level of 8%.\nCPI eased to 3.14% in November on cheaper fuel, below even the Positive band of 4.5–4.8% for December.\nTVN keeps the probabilities until Q4 GDP is out (expected 03/01/2027), because fast industrial output may not fully turn into value added while imported components grow strongly.\nThe remaining risk: new export orders and PMI employment have both fallen for a fourth month."
+  "text": "Kịch bản cơ sở (xác suất 55%): quý IV 11–11,5%, cả năm 9,6–9,7%. Kế hoạch cả năm 10% tương ứng quý IV khoảng 12,5%; trần sức làm ra theo tính toán của TVN khoảng 12,3%.\nSau hai tháng đầu quý IV, cả bốn chỉ số theo dõi đều nằm ở phía Tích cực.\nIIP tháng 10 và 11 tăng khoảng 15,6% (TVN tính từ chỉ số công bố lại) và 18,6%, cao hơn dải Tích cực 13–14%.\nPMI bình quân hai tháng 52,2, trong dải Tích cực 52–53.\nBán lẻ thực khoảng 9,6% và 13,6% (TVN tính), cao hơn mức Tích cực 8%.\nCPI hạ còn 3,14% trong tháng 11 nhờ xăng dầu, thấp hơn cả dải Tích cực 4,5–4,8% cho tháng 12.\nTVN giữ xác suất đến khi có GDP quý IV (dự kiến 03/01/2027), vì sản lượng công nghiệp tăng nhanh chưa chắc chuyển hết thành giá trị tăng thêm khi linh kiện nhập khẩu tăng mạnh.\nCPI bình quân cả năm nhiều khả năng khoảng 4,3–4,4% nếu tháng 12 ở mức 3–4%, thấp hơn dải cơ sở 4,6–4,7%.\nVN-Index 1.571,11 điểm (24/12) nằm trong vùng Tiêu cực 1.550–1.680, ngược chiều với số sản xuất.\nRủi ro còn lại là đơn hàng xuất khẩu mới và việc làm trong PMI cùng giảm tháng thứ tư.",
+  "text_en": "Base case (55% probability): Q4 11–11.5%, full year 9.6–9.7%. The 10% full-year plan corresponds to Q4 near 12.5%; TVN's estimate of the production ceiling is about 12.3%.\nAfter the first two months of Q4, all four tracking indicators sit on the Positive side.\nIIP rose about 15.6% in October (TVN estimate from the restated index) and 18.6% in November, above the Positive band of 13–14%.\nThe two-month PMI average is 52.2, inside the Positive band of 52–53.\nReal retail sales grew about 9.6% and 13.6% (TVN estimate), above the Positive level of 8%.\nCPI eased to 3.14% in November on cheaper fuel, below even the Positive band of 4.5–4.8% for December.\nTVN keeps the probabilities until Q4 GDP is out (expected 03/01/2027), because fast industrial output may not fully turn into value added while imported components grow strongly.\nFull-year average CPI is likely about 4.3–4.4% if December comes in at 3–4%, below the base range of 4.6–4.7%.\nVN-Index at 1,571.11 (24 Dec) sits in the Negative range of 1,550–1,680, opposite to the output data.\nThe remaining risk: new export orders and PMI employment have both fallen for a fourth month."
  },
  {
   "table": "concl",
   "id": "kl_p8",
   "page": "p8",
-  "text": "Ngành đi cùng đầu tư công, hạ tầng và xuất khẩu có lợi thế trong quý IV; ngành bán cho số đông và bất động sản chịu sức ép từ thu nhập thực tăng chậm và vốn vay đắt.",
-  "text_en": "Industries tied to public investment, infrastructure and exports have the edge in Q4; mass-market sellers and property face pressure from slow real incomes and costly credit."
+  "text": "Ngành đi cùng đầu tư công, hạ tầng và xuất khẩu vẫn có lợi thế; lọc hóa dầu mất bớt chỗ dựa vì giá dầu đã giảm; ngành bán cho số đông và bất động sản chịu sức ép từ thu nhập thực tăng chậm và vốn vay đắt.",
+  "text_en": "Industries tied to public investment, infrastructure and exports keep the edge; oil refining has lost some support as crude prices have fallen; mass-market sellers and property face pressure from slow real income growth and expensive credit."
  },
  {
   "table": "part",
@@ -2625,7 +2625,7 @@
   "q4": 12.5,
   "q4_t": "khoảng 12,5%",
   "q4_t_en": "about 12.5%",
-  "note": "Mức quý IV tương ứng kế hoạch cả năm 10%, theo tính toán của TVN.",
+  "note": "TVN tính: muốn cả năm đạt 10% thì quý IV phải tăng khoảng 12,5%.",
   "note_en": "The Q4 rate implied by the 10% full-year plan, per TVN's calculation.",
   "table": "fcorg"
  },
@@ -2667,14 +2667,14 @@
   "kind": "org",
   "who": "ADB",
   "who_en": "ADB",
-  "fy": 7.8,
-  "fy_t": "7,8%",
-  "fy_t_en": "7.8%",
-  "q4": 4.7,
-  "q4_t": "khoảng 4,7%",
-  "q4_t_en": "about 4.7%",
-  "note": "Triển vọng phát triển châu Á tháng 9/2026 (23/9), công bố trước khi có số quý III ngày 03/10.",
-  "note_en": "Asian Development Outlook, Sep 2026 (23 Sep), released before the Q3 data of 3 Oct.",
+  "fy": 9.0,
+  "fy_t": "9,0%",
+  "fy_t_en": "9.0%",
+  "q4": 9.0,
+  "q4_t": "khoảng 9,0%",
+  "q4_t_en": "about 9.0%",
+  "note": "Triển vọng phát triển châu Á tháng 12/2026 (09/12), nâng từ 7,8% hồi tháng 9.",
+  "note_en": "Asian Development Outlook, Dec 2026 (9 Dec), raised from 7.8% in September.",
   "table": "fcorg"
  },
  {
@@ -2683,14 +2683,14 @@
   "kind": "org",
   "who": "World Bank",
   "who_en": "World Bank",
-  "fy": 7.4,
-  "fy_t": "7,4%",
-  "fy_t_en": "7.4%",
-  "q4": 3.2,
-  "q4_t": "khoảng 3,2%",
-  "q4_t_en": "about 3.2%",
-  "note": "Cập nhật kinh tế Đông Á - Thái Bình Dương (06/10). Chưa xác minh được mốc chốt số liệu.",
-  "note_en": "East Asia and Pacific Economic Update (6 Oct). Data cut-off not verified.",
+  "fy": 9.2,
+  "fy_t": "9,2%",
+  "fy_t_en": "9.2%",
+  "q4": 9.7,
+  "q4_t": "khoảng 9,7%",
+  "q4_t_en": "about 9.7%",
+  "note": "Cập nhật kinh tế Việt Nam tháng 12/2026 (09/12), nâng từ 7,4% hồi tháng 10.",
+  "note_en": "Viet Nam Economic Update, Dec 2026 (9 Dec), raised from 7.4% in October.",
   "table": "fcorg"
  },
  {
@@ -3793,5 +3793,199 @@
   "target": "x-cal",
   "text": "Lịch số liệu thêm số Hải quan kỳ 2 tháng 11 (số sơ bộ, báo dẫn 06/12): xuất khẩu 35,34 tỷ USD, nhập khẩu 31,11 tỷ USD (+4,52% so kỳ 2 tháng 10), nhập siêu lũy kế đến 30/11 còn 7,79 tỷ USD",
   "text_en": "Data calendar adds Customs data for the second half of November (preliminary, reported 6 Dec): exports USD 35.34bn, imports USD 31.11bn (+4.52% vs second half of Oct), cumulative deficit to 30 Nov down to USD 7.79bn"
+ },
+ {
+  "table": "capnhat",
+  "id": "cn_p1",
+  "page": "p1",
+  "ngay": "24/12/2026",
+  "kl": "Kinh tế quý IV chạy nhanh hơn kịch bản cơ sở, nhưng VN-Index lại rơi vào vùng Tiêu cực: 1.571,11 điểm ngày 24/12.",
+  "y": [
+   "Sản xuất công nghiệp tháng 11 tăng 18,6%, CPI tháng 11 hạ còn 3,14%.",
+   "GDP quý IV và cả năm dự kiến công bố 03/01/2027: đó là lúc chấm lại kịch bản."
+  ],
+  "lam": "Kinh tế tốt chưa đủ để mua cổ phiếu; tỷ trọng theo bộ mốc của bản tin TVN Insight.",
+  "kl_en": "Q4 activity is running ahead of the base case, yet VN-Index has dropped into the Negative range: 1,571.11 on 24 December.",
+  "y_en": [
+   "Industrial output rose 18.6% in November; November CPI eased to 3.14%.",
+   "Q4 and full-year GDP are due on 3 January 2027, when the scenarios will be scored."
+  ],
+  "lam_en": "A strong economy alone is no reason to buy; size positions by the levels in the TVN Insight newsletter."
+ },
+ {
+  "table": "capnhat",
+  "id": "cn_p9",
+  "page": "p9",
+  "ngay": "24/12/2026",
+  "kl": "Kịch bản cơ sở đặt sẵn trong công cụ lập ngày 04/10; phần CPI nay đã cao hơn thực tế.",
+  "y": [
+   "Muốn CPI bình quân quý IV đạt 5,1%, riêng tháng 12 phải lên khoảng 7,1%, trong khi tháng 11 chỉ 3,14%.",
+   "Nếu tháng 12 ở mức 3–4%, CPI quý IV khoảng 3,7–4,1% và cả năm khoảng 4,3–4,4% (TVN tính)."
+  ],
+  "lam": "Khi thử kịch bản, hãy kéo ô CPI bình quân quý IV về vùng 3,7–4,1% trước rồi mới đọc kết luận.",
+  "kl_en": "The preset base case dates from 4 October; its CPI figure is now above what has happened.",
+  "y_en": [
+   "For Q4 average CPI to reach 5.1%, December alone would need about 7.1%, against 3.14% in November.",
+   "If December comes in at 3–4%, Q4 CPI is about 3.7–4.1% and the full year about 4.3–4.4% (TVN calculation)."
+  ],
+  "lam_en": "Before testing a scenario, drag the Q4 average CPI tile to 3.7–4.1%, then read the conclusion."
+ },
+ {
+  "table": "capnhat",
+  "id": "cn_p2",
+  "page": "p2",
+  "ngay": "24/12/2026",
+  "kl": "Quý III, đầu tư và tiêu dùng kéo tăng trưởng gần ngang nhau, còn xuất khẩu ròng kéo lùi; hai tháng đầu quý IV phần kéo lùi này đang nhẹ đi.",
+  "y": [
+   "Quý III: tiêu dùng góp 7,4 điểm, đầu tư 7,06 điểm, xuất khẩu ròng trừ 3,79 điểm.",
+   "Cán cân hàng hóa tháng 10 xuất siêu 7,31 tỷ USD, tháng 11 xuất siêu 4,23 tỷ USD, trong khi 9 tháng nhập siêu 19,42 tỷ USD."
+  ],
+  "lam": "Nhóm vật liệu, xây dựng hạ tầng hưởng từ đầu tư; đừng suy từ xuất khẩu cao ra lợi nhuận doanh nghiệp nội địa, vì phần lớn linh kiện vẫn phải nhập.",
+  "kl_en": "In Q3 investment and consumption drove growth almost equally while net exports held it back; that drag has been easing in the first two months of Q4.",
+  "y_en": [
+   "Q3: consumption added 7.4 points, investment 7.06 points, and net exports subtracted 3.79 points.",
+   "Goods trade was in surplus by USD 7.31bn in October and USD 4.23bn in November, against a nine-month deficit of USD 19.42bn."
+  ],
+  "lam_en": "Materials and infrastructure builders gain from investment; do not read strong exports as profits for domestic firms, since most components are still imported."
+ },
+ {
+  "table": "capnhat",
+  "id": "cn_p11",
+  "page": "p11",
+  "ngay": "24/12/2026",
+  "kl": "Nỗi lo quý IV chậm lại chưa xảy ra: nhà máy tháng 10 và 11 còn chạy nhanh hơn quý III.",
+  "y": [
+   "Sản xuất công nghiệp tăng khoảng 15,6% và 18,6%, so với 14,8% của quý III.",
+   "Dấu hiệu yếu còn lại là đơn hàng xuất khẩu mới trong PMI giảm tháng thứ tư."
+  ],
+  "lam": "Nhóm đi cùng nhà máy và công trường còn chỗ dựa; theo dõi đơn hàng xuất khẩu trước khi mua thêm.",
+  "kl_en": "The feared Q4 slowdown has not come: factories ran faster in October and November than in Q3.",
+  "y_en": [
+   "Industrial output rose about 15.6% and 18.6%, against 14.8% in Q3.",
+   "The remaining weak spot is new export orders in the PMI, down for a fourth month."
+  ],
+  "lam_en": "Sectors tied to factories and construction sites still have support; watch export orders before adding."
+ },
+ {
+  "table": "capnhat",
+  "id": "cn_p3",
+  "page": "p3",
+  "ngay": "24/12/2026",
+  "kl": "Số liệu độc lập vẫn xác nhận tăng trưởng, và tháng 10–11 còn mạnh hơn quý III.",
+  "y": [
+   "Sản xuất công nghiệp tăng khoảng 15,6% rồi 18,6%; PMI 52,3 rồi 52,1, vẫn trên 50.",
+   "Hai thước lệch nhau: sản lượng tăng nhanh ở ít nhà máy lớn, còn đơn hàng xuất khẩu mới giảm tháng thứ tư."
+  ],
+  "lam": "Chỉ hạ kỳ vọng nhóm xuất khẩu và logistics khi PMI xuống dưới 50 hai tháng liền; hiện chưa xảy ra.",
+  "kl_en": "Independent data still confirm the growth, and October–November were stronger than Q3.",
+  "y_en": [
+   "Industrial output rose about 15.6%, then 18.6%; the PMI was 52.3, then 52.1, still above 50.",
+   "The two gauges diverge: output is rising fast at a few large plants while new export orders fell for a fourth month."
+  ],
+  "lam_en": "Lower expectations for exporters and logistics only if the PMI stays below 50 for two months; that has not happened."
+ },
+ {
+  "table": "capnhat",
+  "id": "cn_p4",
+  "page": "p4",
+  "ngay": "24/12/2026",
+  "kl": "Kinh tế quý III tăng 9,95% nhưng thu nhập thực chỉ tăng 4,87%: chiếc bánh lớn nhanh hơn phần chia cho người lao động.",
+  "y": [
+   "CPI tháng 11 hạ còn 3,14% nên sức mua quý IV dễ thở hơn quý III.",
+   "Bán lẻ thực tháng 11 tăng khoảng 13,6% (TVN tính), nhưng chưa có số thu nhập quý IV để biết sức mua đến từ lương hay từ vay."
+  ],
+  "lam": "Nhóm bán hàng thiết yếu, giá rẻ vẫn bền hơn; chờ số thu nhập quý IV trước khi kỳ vọng hàng cao cấp.",
+  "kl_en": "Q3 GDP grew 9.95% but real income only 4.87%: the pie grew faster than the share going to workers.",
+  "y_en": [
+   "November CPI eased to 3.14%, so purchasing power is under less strain than in Q3.",
+   "Real retail sales rose about 13.6% in November (TVN calculation), but there is no Q4 income figure yet to show whether that came from wages or borrowing."
+  ],
+  "lam_en": "Sellers of low-priced essentials remain sturdier; wait for Q4 income data before betting on premium goods."
+ },
+ {
+  "table": "capnhat",
+  "id": "cn_p5",
+  "page": "p5",
+  "ngay": "24/12/2026",
+  "kl": "Phần lớn vốn vay vẫn vào sản xuất, kinh doanh, nhưng rủi ro nằm ở bất động sản: nợ xấu tăng nhanh hơn dư nợ.",
+  "y": [
+   "Tín dụng đến cuối tháng 11 tăng 14,4% so cuối năm 2025; tháng 12 cần thêm 1,6–2,6 điểm để vào dải 16–17%.",
+   "Số tín dụng theo ngành mới nhất vẫn là ngày 30/6, nên chưa biết phần tăng thêm nửa cuối năm chảy về đâu."
+  ],
+  "lam": "Chọn ngân hàng cho vay bất động sản ít và trích lập dày; chưa kết luận về nợ xấu cho tới khi có số quý IV.",
+  "kl_en": "Most credit still goes to production and business, but the risk is in property: bad debt is growing faster than loans.",
+  "y_en": [
+   "Credit was up 14.4% from end-2025 by the end of November; December needs another 1.6–2.6 points to reach the 16–17% range.",
+   "The latest sector breakdown is still 30 June, so where the second-half increase went is not yet known."
+  ],
+  "lam_en": "Prefer banks with little property lending and thick provisions; hold judgement on bad debt until Q4 data arrive."
+ },
+ {
+  "table": "capnhat",
+  "id": "cn_p6",
+  "page": "p6",
+  "ngay": "24/12/2026",
+  "kl": "Áp lực lạm phát và tỷ giá đã dịu, nhưng tiền vẫn đắt và lãi suất điều hành chưa có dấu hiệu hạ.",
+  "y": [
+   "Giá USD bán ra của Vietcombank là 26.150 đồng ngày 24/12, thấp hơn trần 26.998,65 đồng khoảng 3,1%.",
+   "Lãi suất qua đêm giữa các ngân hàng còn 2% ngày 23/12, từ 7,16% cuối tháng 11; lãi huy động niêm yết 13 tháng vẫn 5,64%, chưa giảm.",
+   "Trừ CPI tháng 11, lãi suất điều hành 4,5% đã thực dương khoảng 1,4 điểm (TVN tính); biểu đồ dưới trừ CPI bình quân 9 tháng 4,52% nên cho kết quả quanh 0."
+  ],
+  "lam": "Đừng đọc lãi suất qua đêm giảm thành lãi vay sắp giảm; chờ lãi cho vay giảm thật.",
+  "kl_en": "Inflation and currency pressure have eased, but money is still expensive and there is no sign yet of a policy rate cut.",
+  "y_en": [
+   "Vietcombank sold USD at 26,150 dong on 24 December, about 3.1% below the ceiling of 26,998.65.",
+   "The overnight interbank rate was 2% on 23 December, down from 7.16% at end-November; the listed 13-month deposit rate is unchanged at 5.64%.",
+   "Net of November CPI, the 4.5% policy rate is about 1.4 points positive in real terms (TVN calculation); the chart below deducts the nine-month average of 4.52%, which gives roughly zero."
+  ],
+  "lam_en": "Do not read lower overnight rates as cheaper loans ahead; wait for lending rates to fall."
+ },
+ {
+  "table": "capnhat",
+  "id": "cn_p7",
+  "page": "p7",
+  "ngay": "24/12/2026",
+  "kl": "Số sản xuất nghiêng về kịch bản Tích cực, còn VN-Index 1.571,11 điểm đang ở vùng Tiêu cực.",
+  "y": [
+   "CPI cả năm nhiều khả năng khoảng 4,3–4,4% nếu tháng 12 ở mức 3–4%; muốn lên 4,6% thì riêng tháng 12 phải khoảng 6,4%.",
+   "Xuất khẩu tháng 12 chỉ cần 43,3 tỷ USD là chạm đỉnh dải cơ sở 608 tỷ USD, trong khi tháng 11 đạt 65,3 tỷ USD.",
+   "Các dải dưới đây lập ngày 04/10, giữ nguyên để chấm điểm công khai vào đầu tháng 1."
+  ],
+  "lam": "Không lấy kịch bản GDP để định tỷ trọng cổ phiếu.",
+  "kl_en": "Output data lean toward the Positive scenario while VN-Index at 1,571.11 is in the Negative range.",
+  "y_en": [
+   "Full-year CPI is likely about 4.3–4.4% if December comes in at 3–4%; reaching 4.6% would take about 6.4% in December alone.",
+   "December exports need only USD 43.3bn to reach the top of the base range (USD 608bn), against USD 65.3bn in November.",
+   "The ranges below date from 4 October and are kept unchanged for public scoring in early January."
+  ],
+  "lam_en": "Do not size equity positions on the GDP scenario."
+ },
+ {
+  "table": "capnhat",
+  "id": "cn_p8",
+  "page": "p8",
+  "ngay": "24/12/2026",
+  "kl": "Nhóm đi cùng đầu tư công và xuất khẩu còn lợi thế; lọc hóa dầu đã mất bớt chỗ dựa.",
+  "y": [
+   "Giải ngân đầu tư công 11 tháng khoảng 84% kế hoạch; xuất khẩu tháng 11 đạt 65,3 tỷ USD.",
+   "Giá dầu Brent đã giảm 8,4% trong 20 phiên, còn 88,4 USD một thùng (24/12)."
+  ],
+  "lam": "Bảng dưới đây xếp hạng theo cấu phần GDP, không phải lệnh mua; khuyến nghị từng mã xem ở TVN Insight.",
+  "kl_en": "Sectors tied to public investment and exports keep the edge; oil refining has lost some support.",
+  "y_en": [
+   "Public investment reached about 84% of plan after 11 months; November exports were USD 65.3bn.",
+   "Brent has fallen 8.4% in 20 sessions to USD 88.4 a barrel (24 December)."
+  ],
+  "lam_en": "The table below ranks sectors by GDP component; it is not a buy list. See TVN Insight for individual stocks."
+ },
+ {
+  "table": "changes",
+  "id": "u202612242200",
+  "upd": "2026-12-24T22:00",
+  "kind": "data",
+  "page": "p7",
+  "target": "p7",
+  "text": "Kết luận từng phần cập nhật theo số tháng 11 và tháng 12; dự báo của World Bank (9,2%) và ADB (9,0%) ngày 09/12",
+  "text_en": "Section conclusions updated with November and December data; new World Bank (9.2%) and ADB (9.0%) forecasts of 9 December"
  }
 ]

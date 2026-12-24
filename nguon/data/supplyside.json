@@ -395,8 +395,8 @@
   "ind_en": "September PMI 51.9, export orders falling",
   "gap": "Khảo sát yếu hơn",
   "gap_en": "Survey weaker",
-  "verdict": "Đà quý IV chậm lại",
-  "verdict_en": "Q4 momentum slowing",
+  "verdict": "Chưa xảy ra: IIP tháng 11 +18,6%",
+  "verdict_en": "Has not happened: November IIP +18.6%",
   "tone": "n"
  },
  {
@@ -507,7 +507,7 @@
   "table": "nd",
   "id": "verify",
   "vi": [
-   "Phần lớn các cặp đối chiếu xác nhận tốc độ tăng của ngành: con số 9,95% có nền hiện vật thật ở nhà máy, công trường, kho bãi và chuồng trại.",
+   "Phần lớn các dòng trong bảng này xác nhận tốc độ tăng của ngành: con số 9,95% có nền hiện vật thật ở nhà máy, công trường, kho bãi và chuồng trại.",
    "Hai cặp cần đọc thận trọng là lưu trú, ăn uống và tài chính: doanh thu và tín dụng tăng nhanh hơn nhiều so với giá trị tăng thêm, nghĩa là một phần mức tăng là giá và đòn bẩy.",
    "PMI 51,9 thấp hơn nhịp IIP không phải mâu thuẫn: khảo sát đo đơn hàng mới và tâm lý tháng 9, còn sản lượng quý III chạy trên đơn hàng cũ; độ vênh này báo trước nhịp chậm lại của quý IV."
   ],
@@ -1417,7 +1417,7 @@
   "table": "nd",
   "id": "rates",
   "vi": [
-   "Chìa khóa lãi suất quý IV nằm ở Fed: khi Fed tăng tiếp, ngành dùng nhiều vốn vay chịu trước, còn ngành xuất khẩu của doanh nghiệp Việt (dệt may, thủy sản, gỗ) có chút lợi về giá khi tiền đồng yếu đi.",
+   "Rủi ro lãi suất lớn nhất từ bên ngoài vẫn là Fed: khi Fed tăng tiếp, ngành dùng nhiều vốn vay chịu trước, còn ngành xuất khẩu của doanh nghiệp Việt (dệt may, thủy sản, gỗ) có chút lợi về giá khi tiền đồng yếu đi.",
    "Điện tử khu vực FDI ít chịu tác động vì đầu vào và đầu ra cùng bằng USD; cú sốc tỷ giá vì vậy dồn lên khu vực trong nước, nơi đang nhập siêu 34,28 tỷ USD."
   ],
   "en": [
@@ -1975,11 +1975,11 @@
   "id": "matrix",
   "vi": [
    "Đọc theo ma trận, hai cấu phần tăng nhanh nhất (I và X) đều đi qua cùng hai ngành: chế biến và xây dựng. Đó là lý do phía sản xuất cho thấy công nghiệp, xây dựng làm ra gần một nửa mức tăng.",
-   "Ngược lại, hàng C của ma trận đi qua thương mại, lưu trú, ăn uống và nông nghiệp, đúng những ngành có phần đóng góp giảm. Tăng trưởng mạnh ở chỗ bán cho nhà máy và cho nước ngoài, yếu ở chỗ bán cho người dân."
+   "Ngược lại, hàng C của ma trận đi qua thương mại, lưu trú, ăn uống và nông nghiệp; trong đó lưu trú, ăn uống có phần đóng góp giảm rõ nhất, từ 3,50% xuống 2,69%. Tăng trưởng mạnh ở chỗ bán cho nhà máy và cho nước ngoài, yếu ở chỗ bán cho người dân."
   ],
   "en": [
    "Read through the matrix, the two fastest components (I and X) both run through the same two industries: manufacturing and construction. That is why the production side shows industry and construction making almost half of growth.",
-   "By contrast, the C row runs through trade, accommodation, food and agriculture, exactly the industries whose share of growth fell. Growth is strong where industries sell to factories and abroad, and weak where they sell to households."
+   "By contrast, the C row runs through trade, accommodation, food and agriculture; among them, the contribution of accommodation and food fell most clearly, from 3.50% to 2.69%. Growth is strong where industries sell to factories and abroad, and weak where they sell to households."
   ]
  }
 ]
