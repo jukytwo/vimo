@@ -3814,8 +3814,8 @@
   "nghia_en": "Goods cleared for import in the first half of December, preliminary customs data.",
   "visao": "Đạt 32,85 tỷ USD, tăng 47,2% so cùng kỳ và cao hơn 29,58 tỷ USD của kỳ 1 tháng 11 khoảng 11,1% (TVN tính), nên kỳ này nhập siêu khoảng 0,99 tỷ USD, sau năm kỳ xuất siêu liên tiếp. Máy vi tính, điện tử và linh kiện 14,61 tỷ USD (+100,6%), máy móc, thiết bị 3,9 tỷ USD (+27,3%), khí đốt hóa lỏng 1,22 tỷ USD (gấp hơn 13 lần cùng kỳ). Nguồn: Cục Hải quan, số sơ bộ (Báo Nhân Dân 24/12/2026 và Doanh nghiệp và Tiếp thị 24/12/2026 dẫn lại, số khớp nhau; bài không ghi ngày Hải quan công bố).",
   "visao_en": "USD 32.85bn, up 47.2% y/y and about 11.1% above USD 29.58bn in the first half of November (TVN calculation), so the period shows a deficit of about USD 0.99bn after five half-month surpluses in a row. Computers, electronics and components USD 14.61bn (+100.6%), machinery and equipment USD 3.9bn (+27.3%), liquefied gas USD 1.22bn (over 13 times a year earlier). Source: Customs, preliminary (as reported by Nhan Dan and Doanh nghiep va Tiep thi, 24 Dec 2026, figures match; the articles give no Customs release date).",
-  "ah": "Nhập linh kiện và khí đốt tăng nhanh hơn xuất khẩu làm nửa đầu tháng 12 quay lại nhập siêu.",
-  "ah_en": "Component and gas imports outpacing exports tip early December back into deficit.",
+  "ah": "So với nửa đầu tháng 11, nhập khẩu tăng 11,1%, nhanh hơn xuất khẩu (6,5%), nên cán cân quay lại nhập siêu; mức 0,99 tỷ USD chỉ bằng khoảng nửa cùng kỳ 2025.",
+  "ah_en": "Against the first half of November, imports rose 11.1%, faster than exports (6.5%), tipping the balance back into deficit; at USD 0.99bn it is about half the gap of a year earlier.",
   "order": 36.01
  },
  {
@@ -3848,8 +3848,8 @@
   "nghia_en": "Exports minus imports since January; negative means a deficit.",
   "visao": "Nhập siêu lũy kế nới lên 9 tỷ USD đến 15/12, từ khoảng 7,79 tỷ USD đến 30/11, do kỳ 1 tháng 12 nhập siêu khoảng 0,99 tỷ USD; phần chênh còn lại do Hải quan điều chỉnh số kỳ trước. Lũy kế xuất khẩu 596,59 tỷ USD (+32,2%), nhập khẩu 605,59 tỷ USD (gần +40%), tổng kim ngạch 1.202,18 tỷ USD, lần đầu vượt 1.200 tỷ USD. Nguồn: Cục Hải quan, số sơ bộ (Báo Nhân Dân 24/12/2026 và Doanh nghiệp và Tiếp thị 24/12/2026 dẫn lại, số khớp nhau; bài không ghi ngày Hải quan công bố).",
   "visao_en": "The cumulative deficit widened to USD 9bn by 15 December from about USD 7.79bn by 30 November, as early December ran a deficit of about USD 0.99bn; the rest of the gap reflects Customs revisions to earlier periods. Exports to date USD 596.59bn (+32.2%), imports USD 605.59bn (almost +40%), total trade USD 1,202.18bn, above USD 1,200bn for the first time. Source: Customs, preliminary (as reported by Nhan Dan and Doanh nghiep va Tiep thi, 24 Dec 2026, figures match; the articles give no Customs release date).",
-  "ah": "Nhập siêu cả năm sát ngưỡng 10 tỷ USD; nửa cuối tháng 12 sẽ quyết định có giữ dưới ngưỡng này không.",
-  "ah_en": "The full-year deficit is close to USD 10bn; the second half of December decides whether it stays below.",
+  "ah": "Nhập siêu lũy kế đến 15/12 là 9,0 tỷ USD, còn cách ngưỡng 10 tỷ USD khoảng 1 tỷ; nửa cuối tháng 12 sẽ quyết định cả năm có vượt ngưỡng này không.",
+  "ah_en": "The cumulative deficit to 15 December is USD 9.0bn, about USD 1bn short of the USD 10bn mark; the second half of December decides whether the full year crosses it.",
   "order": 36.02
  },
  {
@@ -3941,13 +3941,13 @@
   "kl": "Quý III, đầu tư và tiêu dùng kéo tăng trưởng gần ngang nhau, còn xuất khẩu ròng kéo lùi; hai tháng đầu quý IV phần kéo lùi này đang nhẹ đi.",
   "y": [
    "Quý III: tiêu dùng góp 7,4 điểm, đầu tư 7,06 điểm, xuất khẩu ròng trừ 3,79 điểm.",
-   "Cán cân hàng hóa tháng 10 xuất siêu 7,31 tỷ USD, tháng 11 xuất siêu 4,24 tỷ USD, trong khi 9 tháng nhập siêu 19,42 tỷ USD."
+   "Cán cân hàng hóa tháng 10 xuất siêu 7,31 tỷ USD, tháng 11 xuất siêu 4,24 tỷ USD, trong khi 9 tháng nhập siêu 19,42 tỷ USD; nửa đầu tháng 12 nhập siêu nhẹ 0,99 tỷ USD (Hải quan, sơ bộ)."
   ],
   "lam": "Nhóm vật liệu, xây dựng hạ tầng hưởng từ đầu tư; đừng suy từ xuất khẩu cao ra lợi nhuận doanh nghiệp nội địa, vì phần lớn linh kiện vẫn phải nhập.",
   "kl_en": "In Q3 investment and consumption drove growth almost equally while net exports held it back; that drag has been easing in the first two months of Q4.",
   "y_en": [
    "Q3: consumption added 7.4 points, investment 7.06 points, and net exports subtracted 3.79 points.",
-   "Goods trade was in surplus by USD 7.31bn in October and USD 4.24bn in November, against a nine-month deficit of USD 19.42bn."
+   "Goods trade was in surplus by USD 7.31bn in October and USD 4.24bn in November, against a nine-month deficit of USD 19.42bn; the first half of December showed a small deficit of USD 0.99bn (Customs, preliminary)."
   ],
   "lam_en": "Materials and infrastructure builders gain from investment; do not read strong exports as profits for domestic firms, since most components are still imported.",
   "ngay_en": "November 2026"
@@ -4052,18 +4052,18 @@
   "table": "capnhat",
   "id": "cn_p7",
   "page": "p7",
-  "ngay": "24/12/2026",
-  "kl": "Số sản xuất nghiêng về kịch bản Tích cực, còn VN-Index 1.571,11 điểm đang ở vùng kịch bản Tiêu cực (1.550–1.680).",
+  "ngay": "25/12/2026",
+  "kl": "Số sản xuất nghiêng về kịch bản Tích cực, còn VN-Index 1.571,11 điểm (24/12) đang ở vùng kịch bản Tiêu cực (1.550–1.680).",
   "y": [
    "CPI cả năm khoảng 4,3–4,4% nếu tháng 12 ở mức 2,9–3,6% như TVN dự báo; muốn lên 4,6% thì riêng tháng 12 phải khoảng 6,4%.",
-   "Xuất khẩu tháng 12 chỉ cần 43,3 tỷ USD là đạt mức cao nhất của kịch bản cơ sở, 608 tỷ USD cả năm; riêng tháng 11 đã 65,3 tỷ USD.",
+   "Xuất khẩu đến 15/12 đạt 596,59 tỷ USD (Hải quan, sơ bộ); nửa cuối tháng 12 chỉ cần thêm 11,4 tỷ USD là chạm 608 tỷ USD, mức cao nhất của kịch bản cơ sở, trong khi nửa cuối tháng 11 đạt 35,3 tỷ USD.",
    "Các con số dự báo dưới đây lập ngày 04/10, giữ nguyên để chấm đúng sai công khai vào đầu tháng 1."
   ],
   "lam": "Không lấy kịch bản GDP để quyết định mua bao nhiêu cổ phiếu; tỷ trọng xem ở bản tin TVN Insight.",
-  "kl_en": "Output data lean toward the Positive scenario while VN-Index at 1,571.11 is in the range of the Negative one (1,550–1,680).",
+  "kl_en": "Output data lean toward the Positive scenario while VN-Index at 1,571.11 (24 December) is in the range of the Negative one (1,550–1,680).",
   "y_en": [
    "Full-year CPI is about 4.3–4.4% if December comes in at 2.9–3.6% as TVN forecasts; reaching 4.6% would take about 6.4% in December alone.",
-   "December exports need only USD 43.3bn to reach the top of the base case, USD 608bn for the year; November alone was USD 65.3bn.",
+   "Exports reached USD 596.59bn by 15 December (Customs, preliminary); the second half of December needs only USD 11.4bn more to reach USD 608bn, the top of the base case, against USD 35.3bn in the second half of November.",
    "The forecasts below date from 4 October and are kept unchanged so they can be scored publicly in early January."
   ],
   "lam_en": "Do not use the GDP scenario to decide how much equity to hold; see the TVN Insight newsletter for weights."
