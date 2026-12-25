@@ -16,6 +16,7 @@ Hai bản trên claude.ai dùng đường dẫn clip đầy đủ (`https://juky
 ## Cập nhật số liệu
 
 1. Sửa `nguon/data/<bộ>.json` bằng Python: đọc, sửa đúng dòng theo cặp (table, id), ghi lại với `ensure_ascii=False, indent=1`. Giữ nguyên mọi dòng và trường khác.
+   Hai loại ngày trong `meta.json`, không ghi lẫn: `last_upd` (YYYY-MM-DD) là ngày sửa trang, hiện ở nhãn "cập nhật" đầu trang; `asof` (DD/MM/YYYY) là ngày của số mới nhất dùng trong phần phân tích, hiện ở mọi chỗ "Số liệu đến"; `capnhat.ngay` là ngày số mới nhất của riêng khối đó. Sửa trang mà không có số của hôm nay thì chỉ đổi `last_upd`, giữ `asof`. `--kiem` báo LỆCH NGÀY khi ghi sai thứ tự.
 2. `python3 nguon/dung.py` ghi số vào `index.html`, đổi bản `sw.js`, xuất `nguon/out/web.html`, `nguon/out/offline.html`, `nguon/out/dashboard/<bộ>.json`.
 3. `python3 nguon/dung.py --kiem` phải báo KHỚP.
 4. Commit `nguon/data`, `index.html`, `sw.js` (tác giả jukytwo), push lên main.

@@ -49,7 +49,7 @@
     '.vmx-brand{transform:scale(.72);transform-origin:left bottom;opacity:.85}',
     '.vmx-brand.vmx-off{display:none!important}',
     '@media print{.vmx-brand.vmx-off{display:block!important}}',
-    '@media(max-width:760px){.qa-fab{width:40px!important;height:40px!important;min-width:40px!important;transition:transform .2s,opacity .2s}html.vmx-down .qa-fab{transform:translateY(90px);opacity:0;pointer-events:none}.vm-page .card{scroll-margin-top:120px}}',
+    '@media(max-width:760px){.qa-fab{width:40px!important;height:40px!important;min-width:40px!important;padding:0!important;justify-content:center;font-size:0!important;gap:0!important;transition:transform .2s,opacity .2s}html.vmx-down .qa-fab{transform:translateY(90px);opacity:0;pointer-events:none}.vm-page .card{scroll-margin-top:120px}}',
     /* 5 · bảng rộng trên điện thoại */
     '.vmx-tw{overflow-x:auto;-webkit-overflow-scrolling:touch;position:relative;max-width:100%}',
     '.vmx-hint{display:none;font-size:12px;color:var(--color-muted,#5b6577);margin:4px 0;font-weight:600}',

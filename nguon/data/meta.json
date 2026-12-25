@@ -12,8 +12,8 @@
   "id": "asof",
   "label": "Số liệu đến",
   "value": null,
-  "text": "25/12/2026",
-  "text_en": "25/12/2026"
+  "text": "24/12/2026",
+  "text_en": "24/12/2026"
  },
  {
   "table": "info",
@@ -3937,7 +3937,7 @@
   "table": "capnhat",
   "id": "cn_p2",
   "page": "p2",
-  "ngay": "tháng 11/2026",
+  "ngay": "15/12/2026",
   "kl": "Quý III, đầu tư và tiêu dùng kéo tăng trưởng gần ngang nhau, còn xuất khẩu ròng kéo lùi; hai tháng đầu quý IV phần kéo lùi này đang nhẹ đi.",
   "y": [
    "Quý III: tiêu dùng góp 7,4 điểm, đầu tư 7,06 điểm, xuất khẩu ròng trừ 3,79 điểm.",
@@ -3950,7 +3950,7 @@
    "Goods trade was in surplus by USD 7.31bn in October and USD 4.24bn in November, against a nine-month deficit of USD 19.42bn; the first half of December showed a small deficit of USD 0.99bn (Customs, preliminary)."
   ],
   "lam_en": "Materials and infrastructure builders gain from investment; do not read strong exports as profits for domestic firms, since most components are still imported.",
-  "ngay_en": "November 2026"
+  "ngay_en": "15/12/2026"
  },
  {
   "table": "capnhat",
@@ -4036,14 +4036,14 @@
   "kl": "Áp lực lạm phát và tỷ giá đã dịu, nhưng tiền vẫn đắt và lãi suất điều hành chưa có dấu hiệu hạ.",
   "y": [
    "Giá USD bán ra của Vietcombank là 26.150 đồng ngày 24/12, thấp hơn trần 26.998,65 đồng khoảng 3,1%.",
-   "Lãi suất qua đêm giữa các ngân hàng còn 2% ngày 23/12, từ 7,16% cuối tháng 11; lãi gửi 13 tháng niêm yết bình quân ở MBB, ACB, TCB, VPB vẫn 5,64%, không đổi từ cuối tháng 10.",
+   "Lãi suất qua đêm giữa các ngân hàng còn 2,23% ngày 23/12, từ 7,16% cuối tháng 11; lãi gửi 13 tháng niêm yết bình quân ở MBB, ACB, TCB, VPB vẫn 5,64%, không đổi từ cuối tháng 10.",
    "Lãi suất điều hành 4,5% đang cao hơn CPI tháng 11 khoảng 1,4 điểm (TVN tính); biểu đồ dưới trừ CPI bình quân 9 tháng 4,52% nên cho kết quả quanh 0."
   ],
   "lam": "Đừng đọc lãi suất qua đêm giảm thành lãi vay sắp giảm; chờ lãi cho vay giảm thật.",
   "kl_en": "Inflation and currency pressure have eased, but money is still expensive and there is no sign yet of a policy rate cut.",
   "y_en": [
    "Vietcombank sold USD at 26,150 dong on 24 December, about 3.1% below the ceiling of 26,998.65.",
-   "The overnight interbank rate was 2% on 23 December, down from 7.16% at end-November; the average listed 13-month deposit rate at MBB, ACB, TCB and VPB is still 5.64%, unchanged since end-October.",
+   "The overnight interbank rate was 2.23% on 23 December, down from 7.16% at end-November; the average listed 13-month deposit rate at MBB, ACB, TCB and VPB is still 5.64%, unchanged since end-October.",
    "The 4.5% policy rate is about 1.4 points above November CPI (TVN calculation); the chart below deducts the nine-month average of 4.52%, which gives roughly zero."
   ],
   "lam_en": "Do not read lower overnight rates as cheaper loans ahead; wait for lending rates to fall."
@@ -4052,7 +4052,7 @@
   "table": "capnhat",
   "id": "cn_p7",
   "page": "p7",
-  "ngay": "25/12/2026",
+  "ngay": "24/12/2026",
   "kl": "Số sản xuất nghiêng về kịch bản Tích cực, còn VN-Index 1.571,11 điểm (24/12) đang ở vùng kịch bản Tiêu cực (1.550–1.680).",
   "y": [
    "CPI cả năm khoảng 4,3–4,4% nếu tháng 12 ở mức 2,9–3,6% như TVN dự báo; muốn lên 4,6% thì riêng tháng 12 phải khoảng 6,4%.",

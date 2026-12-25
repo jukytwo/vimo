@@ -107,6 +107,25 @@ def dung():
     print("Đã dựng: index.html, sw.js (tvn-vimo-%s), nguon/out/web.html, nguon/out/offline.html, nguon/out/dashboard/*.json" % ver)
 
 
+def kiem_ngay(ds):
+    """Hai loại ngày không được lẫn (25/12/2026): last_upd là ngày cập nhật trang (nhãn "cập nhật" đầu trang);
+    asof và capnhat.ngay là ngày của SỐ LIỆU ("số liệu đến"). Ngày số liệu không được muộn hơn ngày cập nhật,
+    và không khối "Kết luận lúc này" nào được muộn hơn asof."""
+    def ng(s):
+        m = re.fullmatch(r"(\d\d)/(\d\d)/(\d{4})", s or "")
+        return "-".join(reversed(m.groups())) if m else None
+    tin = {r["id"]: r.get("text") for r in ds["meta"] if r.get("table") == "info"}
+    asof, upd, ra = ng(tin.get("asof")), tin.get("last_upd") or "", []
+    if not asof or not re.fullmatch(r"\d{4}-\d\d-\d\d", upd):
+        return ["meta/info: asof phải là DD/MM/YYYY, last_upd phải là YYYY-MM-DD"]
+    if asof > upd:
+        ra.append(f"asof {asof} muộn hơn last_upd {upd}")
+    for r in ds["meta"]:
+        if r.get("table") == "capnhat" and (ng(r.get("ngay")) or "") > asof:
+            ra.append(f"khối {r['id']} ghi {r['ngay']}, muộn hơn asof {asof}")
+    return ra
+
+
 def kiem(args):
     ds = doc_data(); loi = 0
     def so(ten, a, b):
@@ -117,6 +136,8 @@ def kiem(args):
         if not any(a.get(k) != b.get(k) for k in THU_TU):
             print(f"KHỚP  {ten}")
     so("index.html (GitHub)", doc_khoi(open(os.path.join(GOC, "index.html"), encoding="utf-8").read()), ds)
+    for x in kiem_ngay(ds):
+        loi += 1; print("LỆCH NGÀY  " + x)
     dc = ban_claude(ds)
     for a in args:
         if os.path.isdir(a):
