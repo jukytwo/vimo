@@ -29,7 +29,7 @@ Hai bản trên claude.ai dùng đường dẫn clip đầy đủ (`https://juky
 ## Sửa giao diện
 
 - Bản GitHub: sửa `index.html` hoặc các tệp js riêng (`vm-ui.js`, `vm-widata.js`, `khoa-tra-phi.js`).
-- Web app và bản offline: sửa `nguon/khung/<bản>.html.txt`, giữ đúng một chỗ `__VM_DATA__`. Đuôi `.txt` để GitHub Pages không chạy khung như một trang.
+- Web app và bản offline: sửa `nguon/khung/<bản>.html.txt`, giữ đúng một chỗ `__VM_DATA__` và một chỗ `__VM_UI__` (`dung.py` chèn `vm-ui.js` ở gốc kho vào đó, nên sửa `vm-ui.js` là cả hai bản cùng đổi sau khi dựng và đăng lại). Đuôi `.txt` để GitHub Pages không chạy khung như một trang.
 - Rồi chạy dựng, kiểm, commit, đăng như trên.
 
 ## Bảng số vĩ mô đầy đủ, dự báo tổ chức (tên tệp `widata.*` giữ từ bản WiData 30/10/2026)

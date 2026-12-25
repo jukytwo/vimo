@@ -10,7 +10,7 @@ Chạy từ gốc kho vimo:
 
 Quy tắc: muốn đổi số thì sửa nguon/data/<bộ>.json rồi chạy dựng; không vá tay vào từng bản.
 Muốn đổi mã giao diện của web app hay bản offline thì sửa nguon/khung/<bản>.html.txt
-(giữ nguyên chỗ __VM_DATA__), của bản GitHub thì sửa index.html; rồi chạy dựng.
+(giữ nguyên chỗ __VM_DATA__ và __VM_UI__; vm-ui.js ở gốc kho được chèn vào __VM_UI__), của bản GitHub thì sửa index.html; rồi chạy dựng.
 """
 import json, os, re, sys, time
 from datetime import datetime, timedelta, timezone
@@ -85,10 +85,15 @@ def dung():
     out = os.path.join(N, "out"); os.makedirs(os.path.join(out, "dashboard"), exist_ok=True)
     dc = ban_claude(ds)
     so, js = bo_sung()
+    ui = open(os.path.join(GOC, "vm-ui.js"), encoding="utf-8").read()
+    assert "</script" not in ui.lower(), "vm-ui.js không được chứa thẻ đóng script"
     them = "<script>" + so + "</script>\n<script>" + js + "</script>\n"
     for ten in ("web", "offline"):
         k = open(os.path.join(N, "khung", ten + ".html.txt"), encoding="utf-8").read()
         assert k.count("__VM_DATA__") == 1, ten
+        # 25/12/2026: vm-ui.js chỉ có một bản ở gốc kho, chèn lúc dựng (trước đây khung nhúng bản chép 27/10 nên thiếu các sửa đổi sau đó)
+        assert k.count("__VM_UI__") == 1, ten
+        k = k.replace("__VM_UI__", "\n" + ui)
         open(os.path.join(out, ten + ".html"), "w", encoding="utf-8").write(chen_cuoi(k.replace("__VM_DATA__", khoi(dc)), them))
     # tệp phụ của dashboard (bộ files trong dashboard): vm-ui.js, vm-widata.js, widata.js
     fd = os.path.join(out, "dashboard_files"); os.makedirs(fd, exist_ok=True)
